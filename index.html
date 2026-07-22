@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ангелина Лопатина — продуктовый дизайнер | B2B и B2C продукты</title>
+<meta name="description" content="Продуктовый дизайнер: сложные B2B-системы и B2C-продукты, ролевые модели и права доступа, интерфейсы для плотных данных, e-commerce, мобильные приложения, AI-продукты. 6 продуктов экосистемы безопасности Reforce.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ангелина Лопатина — продуктовый дизайнер сложных операционных систем">
+<meta property="og:description" content="6 продуктов одной экосистемы: диспетчеризация, мониторинг с AI, партнёрская платформа, e-commerce.">
+<meta property="og:image" content="img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230D1319'/><circle cx='16' cy='16' r='5' fill='%23E0A340'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@200;300;400;500;600&family=Manrope:wght@200;300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000000; --bg-2:#0B0B0B; --bg-3:#131313;
+  --line:#1C1C1C; --line-2:#2A2A2A;
+  --ink:#F2F2F0; --ink-2:#8C8C88; --ink-3:#585856;
+  --ok:#5FB584; --warn:#E8AE4B; --alarm:#E05F4C; --idle:#585856;
+  --paper:#F4F3F0; --paper-2:#E2E0DB; --paper-ink:#0E0E0E; --paper-ink-2:#5A5A56;
+  --sans:'Onest','Manrope','Inter',system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --pad:clamp(20px,5vw,64px);
+  --t:.35s cubic-bezier(.4,0,.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--ink);
+  font:400 16px/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:var(--warn);color:var(--bg)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--warn);outline-offset:3px}
+
+.eyebrow{
+  font:500 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);
+}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+
+/* ── NAV ────────────────────────────────────────── */
+.nav{
+  position:fixed;inset:0 0 auto;z-index:60;
+  background:rgba(0,0,0,.82);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.nav__in{
+  max-width:1240px;margin:0 auto;padding:13px var(--pad);
+  display:flex;align-items:center;gap:18px;
+}
+.nav__id{font:600 14px/1 var(--sans);letter-spacing:-.01em}
+.nav__sp{flex:1}
+.nav__lnk{
+  font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);transition:color var(--t);
+}
+.nav__lnk:hover{color:var(--ink)}
+.nav__cta{
+  font:500 12px/1 var(--mono);letter-spacing:.06em;
+  border:1px solid var(--line-2);border-radius:2px;padding:9px 14px;
+  color:var(--ink-2);transition:var(--t);
+}
+.nav__cta:hover{border-color:var(--warn);color:var(--warn)}
+.lang{display:flex;border:1px solid var(--line-2);border-radius:2px;overflow:hidden}
+.lang button{
+  font:500 11px/1 var(--mono);letter-spacing:.08em;background:none;border:0;
+  color:var(--ink-3);padding:9px 10px;cursor:pointer;transition:var(--t);
+}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--warn);color:var(--bg)}
+
+@media(max-width:720px){.nav__lnk{display:none}}
+
+/* ── HERO ───────────────────────────────────────── */
+.hero{position:relative;padding-block:clamp(82px,9.6vh,112px) 0;overflow:hidden}
+.bloom{position:absolute;left:0;right:0;top:0;height:min(1080px,118vh);
+  pointer-events:none;z-index:0;overflow:hidden}
+.bloom::before{content:'';position:absolute;left:50%;top:34%;
+  width:min(1440px,142vw);aspect-ratio:1.35;transform:translateX(-50%);
+  background:radial-gradient(ellipse at center,rgba(232,174,75,.40) 0%,rgba(232,174,75,.16) 28%,rgba(232,174,75,.05) 47%,transparent 66%);
+  filter:blur(18px)}
+.bloom::after{content:'';position:absolute;right:-12%;top:-18%;
+  width:min(700px,74vw);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(95,181,132,.15),transparent 62%)}
+.hero>.wrap{position:relative;z-index:1}
+
+.hero__head{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start}
+.hero__eyebrow{margin-bottom:22px}
+.hero h1{
+  font-family:var(--sans);font-weight:200;
+  font-size:clamp(38px,6.6vw,86px);line-height:1.02;letter-spacing:-.038em;
+  max-width:15ch;
+}
+.hero h1 .dim{color:var(--ink-3)}
+.hero h1 em{font-style:normal;font-weight:300;color:var(--warn)}
+.hero__aside{max-width:26ch;text-align:right;padding-top:12px}
+.hero__aside p{font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+.hero__aside img{
+  width:76px;height:76px;border-radius:50%;object-fit:cover;
+  margin:0 0 16px auto;border:1px solid var(--line-2);
+}
+@media(max-width:860px){
+  .hero__head{grid-template-columns:1fr}
+  .hero__aside{text-align:left;max-width:44ch;padding-top:0;margin-top:26px}
+  .hero__aside img{margin-left:0}
+}
+
+.hero__sub{
+  font-weight:300;font-size:clamp(15px,1.7vw,20px);line-height:1.6;
+  color:var(--ink-2);max-width:56ch;margin-top:clamp(18px,2.3vh,30px);
+}
+.hero__sub b{color:var(--ink);font-weight:400}
+
+/* полоса миниатюр */
+.reel{
+  margin-top:clamp(24px,3.4vh,48px);padding-bottom:clamp(22px,3.4vh,40px);
+  display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+}
+.reel__cta{
+  font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-2);white-space:nowrap;transition:color var(--t);
+}
+.reel__cta:hover{color:var(--warn)}
+.reel__strip{display:flex;gap:9px;justify-content:center;overflow:hidden}
+.thumb{
+  width:clamp(80px,9.4vw,118px);aspect-ratio:4/3;border-radius:5px;
+  overflow:hidden;border:1px solid var(--line-2);background:var(--bg-2);
+  flex:none;cursor:pointer;transition:var(--t);
+}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;
+  filter:saturate(.72) brightness(.78);transition:var(--t)}
+.thumb:hover{transform:translateY(-4px);border-color:var(--warn)}
+.thumb:hover img{filter:saturate(1) brightness(1)}
+.reel__scroll{
+  display:flex;align-items:center;gap:11px;
+  font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-3);white-space:nowrap;
+}
+.reel__scroll i{
+  width:34px;height:34px;border-radius:50%;border:1px solid var(--line-2);
+  display:grid;place-items:center;font-style:normal;font-size:13px;
+  animation:bob 2.4s ease-in-out infinite;
+}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(max-width:820px){
+  .reel{grid-template-columns:1fr;gap:20px}
+  .reel__strip{justify-content:flex-start;overflow-x:auto;
+    scrollbar-width:none;padding-bottom:2px}
+  .reel__strip::-webkit-scrollbar{display:none}
+  .reel__scroll{display:none}
+}
+
+/* ── STATS ──────────────────────────────────────── */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.stat{padding:28px clamp(20px,2.2vw,32px);border-right:1px solid var(--line)}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:0;padding-right:0}
+.stat__n{
+  font:400 clamp(26px,3.4vw,40px)/1 var(--mono);
+  color:var(--warn);letter-spacing:-.02em;
+}
+.stat__l{font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:9px;max-width:22ch}
+@media(max-width:840px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:24px clamp(18px,4vw,28px)}
+  .stat:nth-child(odd){padding-left:0}
+  .stat:nth-child(even){border-right:0;padding-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:460px){
+  .stats{grid-template-columns:1fr}
+  .stat{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .stat:last-child{border-bottom:0}
+  .stat__l{max-width:none}
+}
+
+/* ── SECTION ────────────────────────────────────── */
+.sec{padding-block:clamp(64px,9vh,110px)}
+.sec__h{
+  display:flex;align-items:baseline;gap:16px;
+  padding-bottom:15px;border-bottom:1px solid var(--line);margin-bottom:34px;
+}
+.sec__h h2{font:600 clamp(22px,2.8vw,32px)/1.15 var(--sans);letter-spacing:-.025em}
+.sec__h span{font:400 11px/1 var(--mono);color:var(--ink-3);margin-left:auto}
+
+/* ── WORK ───────────────────────────────────────── */
+.work{display:grid;gap:1px;background:var(--line)}
+.card{
+  background:var(--bg);padding:24px 0 28px;cursor:pointer;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,54px);
+  align-items:start;transition:background var(--t);
+}
+.card:hover{background:var(--bg-2)}
+.card__l{padding-inline:4px 0}
+.card__top{display:flex;align-items:baseline;gap:12px;margin-bottom:13px;flex-wrap:wrap}
+.card__n{font:400 11px/1 var(--mono);color:var(--warn)}
+.card__st{font:400 10px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.card__state{
+  font:500 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;
+  display:inline-flex;align-items:center;gap:6px;margin-left:auto;white-space:nowrap;
+}
+.card__state i{width:6px;height:6px;border-radius:50%;flex:none}
+.s-ok{color:var(--ok)} .s-ok i{background:var(--ok)}
+.s-dev{color:var(--warn)} .s-dev i{background:var(--warn)}
+.s-idle{color:var(--idle)} .s-idle i{background:var(--idle)}
+.card h3{font:600 clamp(19px,2.3vw,26px)/1.2 var(--sans);letter-spacing:-.022em;margin-bottom:11px}
+.card p{font-size:14.5px;line-height:1.62;color:var(--ink-2);max-width:52ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tag{
+  font:400 10.5px/1 var(--mono);letter-spacing:.05em;color:var(--ink-3);
+  border:1px solid var(--line-2);border-radius:2px;padding:5px 8px;
+}
+/* ── МОКАПЫ НА КАРТОЧКАХ ─────────────────────── */
+.card__img{
+  position:relative;aspect-ratio:4/3;overflow:hidden;
+  border:1px solid var(--line);border-radius:10px;
+  background:linear-gradient(155deg,#141414,#0B0B0B 62%);
+  display:grid;place-items:center;padding:18px;
+}
+.card__img::after{                       /* мягкий тёплый свет за мокапом */
+  content:'';position:absolute;inset:auto -20% -46% -20%;height:78%;
+  background:radial-gradient(ellipse at center,rgba(232,174,75,.16),transparent 66%);
+  pointer-events:none;
+}
+
+/* браузерное окно */
+.mock-web{
+  position:relative;z-index:1;width:100%;border-radius:7px;overflow:hidden;
+  background:#0F0F0F;border:1px solid #262626;
+  box-shadow:0 16px 34px -18px rgba(0,0,0,.9);
+  transition:transform var(--t);
+}
+.mock-web__bar{
+  display:flex;align-items:center;gap:5px;padding:7px 9px;
+  background:#171717;border-bottom:1px solid #242424;
+}
+.mock-web__bar i{width:6px;height:6px;border-radius:50%;background:#2E2E2E;display:block}
+.mock-web__bar span{
+  flex:1;height:9px;border-radius:4px;background:#202020;margin-left:6px;max-width:58%;
+}
+.mock-web img{
+  width:100%;display:block;aspect-ratio:16/10;object-fit:contain;object-position:center;
+  background:#0C0C0C;filter:saturate(.9) brightness(.94);transition:var(--t);
+}
+
+/* корпус телефона */
+.mock-phone{
+  position:absolute;z-index:1;top:18px;bottom:18px;left:50%;
+  transform:translateX(-50%);width:auto;aspect-ratio:360/750;
+  border-radius:16px;padding:4px;background:#1C1C1C;
+  border:1px solid #2C2C2C;box-shadow:0 16px 34px -16px rgba(0,0,0,.9);
+  transition:transform var(--t);
+}
+.mock-phone::before{
+  content:'';position:absolute;top:9px;left:50%;transform:translateX(-50%);
+  width:34%;height:8px;border-radius:5px;background:#000;z-index:2;
+}
+.mock-phone img{
+  width:100%;height:100%;object-fit:contain;object-position:center;
+  background:#0C0C0C;border-radius:13px;display:block;
+  filter:saturate(.9) brightness(.94);transition:var(--t);
+}
+.card:hover .mock-web{transform:translateY(-4px)}
+.card:hover .mock-phone{transform:translateX(-50%) translateY(-4px)}
+.card:hover .mock-web img,.card:hover .mock-phone img{filter:saturate(1) brightness(1)}
+
+.card__open{
+  position:absolute;left:0;bottom:0;z-index:3;
+  font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;
+  background:var(--warn);color:var(--bg);padding:8px 11px;
+  opacity:0;transform:translateY(100%);transition:var(--t);
+}
+.card:hover .card__open{opacity:1;transform:translateY(0)}
+@media(max-width:800px){
+  .card{grid-template-columns:1fr;gap:18px}
+  .card__img{order:-1;aspect-ratio:16/10;padding:22px}
+}
+
+/* ── ABOUT ──────────────────────────────────────── */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+.about p{margin-bottom:15px;color:var(--ink-2);line-height:1.68;font-size:15px}
+.about p b{color:var(--ink);font-weight:500}
+.about p:first-child{font-size:17px;color:var(--ink)}
+.about__more{
+  display:inline-block;
+  font:500 12.5px/1 var(--mono);letter-spacing:.06em;
+  background:var(--warn);color:var(--bg);
+  border:1px solid var(--warn);border-radius:2px;
+  padding:14px 20px;transition:var(--t);
+}
+.about__more:hover{background:transparent;color:var(--warn)}
+.skill{border-top:1px solid var(--line);padding:14px 0}
+.skill:last-child{border-bottom:1px solid var(--line)}
+.skill__k{font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--warn);margin-bottom:8px}
+.skill__v{font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+
+/* ── CONTACT ────────────────────────────────────── */
+.contact{border-top:1px solid var(--line);padding-block:clamp(52px,8vh,88px) 60px}
+.contact h2{font:600 clamp(26px,4vw,44px)/1.1 var(--sans);letter-spacing:-.03em;margin-bottom:16px}
+.contact p{color:var(--ink-2);max-width:56ch;margin-bottom:30px;line-height:1.65}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  font:500 13px/1 var(--mono);letter-spacing:.03em;
+  border:1px solid var(--line-2);border-radius:2px;padding:14px 18px;
+  color:var(--ink);transition:var(--t);
+}
+.btn:hover{border-color:var(--warn);color:var(--warn)}
+.btn--f{background:var(--warn);border-color:var(--warn);color:var(--bg)}
+.btn--f:hover{background:transparent;color:var(--warn)}
+.foot{
+  border-top:1px solid var(--line);padding-block:22px 34px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font:400 11px/1.5 var(--mono);color:var(--ink-3);
+}
+
+/* ── MODAL (paper) ──────────────────────────────── */
+.ov{
+  position:fixed;inset:0;z-index:100;background:rgba(6,10,13,.72);
+  backdrop-filter:blur(5px);opacity:0;pointer-events:none;transition:opacity var(--t);
+}
+.ov.on{opacity:1;pointer-events:auto}
+.md{
+  position:fixed;inset:0 0 0 auto;z-index:101;width:min(920px,100%);
+  background:var(--paper);color:var(--paper-ink);
+  transform:translateX(100%);transition:transform .42s cubic-bezier(.4,0,.2,1);
+  overflow-y:auto;overscroll-behavior:contain;
+}
+.md.on{transform:translateX(0)}
+.md__bar{
+  position:sticky;top:0;z-index:5;background:var(--paper);
+  border-bottom:1px solid var(--paper-2);
+  padding:13px clamp(20px,4vw,52px);
+  display:flex;align-items:center;gap:14px;
+}
+.md__bar b{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--paper-ink-2)}
+.md__x{
+  margin-left:auto;font:500 11px/1 var(--mono);letter-spacing:.08em;
+  border:1px solid var(--paper-2);border-radius:2px;padding:9px 12px;
+  background:none;cursor:pointer;color:var(--paper-ink);transition:var(--t);
+}
+.md__x:hover{background:var(--paper-ink);color:var(--paper)}
+.md__in{padding:clamp(28px,4.4vw,58px) clamp(20px,4vw,52px) 90px}
+.md h2{font:600 clamp(26px,3.6vw,42px)/1.1 var(--sans);letter-spacing:-.032em;margin-bottom:18px}
+.md__task{
+  font-size:clamp(16px,1.9vw,20px);line-height:1.5;font-weight:500;
+  border-left:2px solid var(--warn);padding-left:16px;margin:22px 0 26px;
+}
+.md__facts{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:1px;background:var(--paper-2);border:1px solid var(--paper-2);margin-bottom:8px;
+}
+.fact{background:var(--paper);padding:13px 15px}
+.fact__k{font:400 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--paper-ink-2)}
+.fact__v{font-size:13.5px;line-height:1.45;margin-top:6px;font-weight:500}
+.md h3{
+  font:600 17px/1.3 var(--sans);letter-spacing:-.015em;
+  margin:34px 0 12px;padding-top:16px;border-top:1px solid var(--paper-2);
+}
+.md h3:first-of-type{border-top:0;padding-top:0}
+.md p{margin-bottom:13px;line-height:1.68;font-size:15px;color:#28323b}
+.md p b{color:var(--paper-ink);font-weight:600}
+.md ul{margin:0 0 15px 18px}
+.md li{margin-bottom:7px;line-height:1.6;font-size:15px;color:#28323b}
+.md__flow{
+  font:400 12.5px/1.85 var(--mono);background:#DFE3E5;
+  padding:15px 17px;margin:6px 0 18px;white-space:pre;overflow-x:auto;
+}
+.md__q{
+  border-left:2px solid var(--paper-2);padding:2px 0 2px 16px;
+  margin:16px 0;color:var(--paper-ink-2);font-size:14.5px;line-height:1.6;
+}
+.md table{width:100%;border-collapse:collapse;margin:8px 0 20px;font-size:14px}
+.md th,.md td{border:1px solid var(--paper-2);padding:9px 12px;text-align:left;vertical-align:top;line-height:1.5}
+.md th{font:500 10px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--paper-ink-2);background:#E3E6E8}
+
+/* ── BEFORE / AFTER ─────────────────────────────── */
+.ba{display:grid;gap:14px;margin:22px 0 8px}
+.ba--2{grid-template-columns:1fr 1fr}
+.ba--m{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));max-width:640px}
+.ba figure{margin:0;min-width:0}
+.frame{
+  position:relative;border-radius:12px;overflow:hidden;
+  border:1px solid var(--paper-2);background:#fff;
+  box-shadow:0 1px 2px rgba(16,20,24,.05),0 8px 22px -14px rgba(16,20,24,.28);
+}
+.frame img{width:100%;display:block}
+.badge{
+  position:absolute;top:11px;left:11px;z-index:2;
+  font:500 9.5px/1 var(--mono);letter-spacing:.13em;text-transform:uppercase;
+  padding:6px 9px;border-radius:5px;backdrop-filter:blur(6px);
+}
+.badge--was{background:rgba(20,24,28,.72);color:#F0EEE9}
+.badge--now{background:rgba(224,163,64,.94);color:#141618}
+.badge--cut{background:rgba(219,83,67,.92);color:#fff}
+.ba figcaption{
+  font:400 11.5px/1.5 var(--mono);color:var(--paper-ink-2);
+  padding:9px 2px 0;
+}
+.ba figcaption b{display:block;font:500 12.5px/1.4 var(--sans);color:var(--paper-ink);margin-bottom:3px}
+@media(max-width:560px){.ba--m{gap:12px}}
+
+/* ── BEFORE / AFTER ─────────────────────────────── */
+.ba{display:grid;gap:16px;margin:22px 0 10px}
+/* десктопные макеты — во всю ширину модалки, друг под другом */
+.ba--d{grid-template-columns:1fr;margin-inline:calc(clamp(20px,4vw,52px) * -1)}
+.ba--d .frame{border-radius:10px}
+.ba--d figcaption{padding-inline:clamp(20px,4vw,52px)}
+/* мобильные — по две в ряд, дальше переносятся */
+.ba--m{grid-template-columns:1fr 1fr;gap:16px;max-width:560px}
+.ba--m .frame img{width:100%;height:auto;display:block}
+.ba figure{margin:0;min-width:0}
+.frame{
+  position:relative;border-radius:12px;overflow:hidden;
+  border:1px solid var(--paper-2);background:#fff;
+  box-shadow:0 1px 2px rgba(16,20,24,.05),0 8px 22px -14px rgba(16,20,24,.30);
+}
+.frame img{width:100%;display:block}
+.badge{
+  position:absolute;top:11px;left:11px;z-index:2;
+  font:500 9.5px/1 var(--mono);letter-spacing:.13em;text-transform:uppercase;
+  padding:6px 9px;border-radius:5px;
+}
+.badge--was{background:rgba(20,24,28,.78);color:#F0EEE9}
+.badge--now{background:rgba(224,163,64,.95);color:#141618}
+.badge--cut{background:rgba(219,83,67,.94);color:#fff}
+.ba figcaption{font:400 11.5px/1.55 var(--mono);color:var(--paper-ink-2);padding:9px 2px 0}
+.ba figcaption b{display:block;font:500 12.5px/1.4 var(--sans);color:var(--paper-ink);margin-bottom:3px}
+@media(max-width:560px){.ba--m{gap:12px}}
+.shots{display:grid;gap:12px;margin:18px 0 4px}
+.shot{border:1px solid var(--paper-2);background:#fff;overflow:hidden}
+.shot img{width:100%}
+.shot figcaption{
+  font:400 11px/1.45 var(--mono);color:var(--paper-ink-2);
+  padding:9px 12px;border-top:1px solid var(--paper-2);background:#E3E6E8;
+}
+@media(min-width:680px){.shots--2{grid-template-columns:1fr 1fr}}
+.md__note{
+  font-size:13.5px;line-height:1.6;color:var(--paper-ink-2);
+  background:#E3E6E8;padding:13px 15px;margin:16px 0;
+}
+body.lock{overflow:hidden}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav__in">
+  <a href="#top" class="nav__id">Ангелина Лопатина</a>
+  <span class="nav__sp"></span>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="ru" aria-pressed="true">RU</button><button data-lang="en" aria-pressed="false">EN</button></div>
+  <a href="#work" class="nav__lnk" data-i="nav_work">Работы</a>
+  <a href="about.html" class="nav__lnk" data-i="nav_about">Обо мне</a>
+  <a href="#contact" class="nav__cta" data-i="nav_cta">Связаться</a>
+</div></nav>
+
+<main id="top">
+
+<header class="hero">
+  <div class="bloom"></div>
+
+  <div class="wrap">
+    <div class="hero__head">
+      <div>
+        <div class="eyebrow hero__eyebrow" data-i="eyebrow">Product Designer · UX/UI Designer</div>
+        <h1 data-i="h1">Проектирую системы,<br><span class="dim">в&nbsp;которых работают</span><br><em>под&nbsp;давлением</em></h1>
+      </div>
+      <div class="hero__aside">
+        <img src="img/photo/ava.webp" alt="Ангелина Лопатина">
+        <p data-i="aside">Шесть продуктов экосистемы Reforce&nbsp;— от&nbsp;витрины до&nbsp;диспетчеризации выездов: мониторинг, партнёрская платформа, магазин, мобильный кабинет.</p>
+      </div>
+    </div>
+
+    <p class="hero__sub" data-i="sub">
+      <b>B2B-платформы и B2C-продукты:</b> диспетчеризация, мониторинг с AI,
+      партнёрские расчёты, e-commerce. Там, где несколько ролей, плотные данные
+      и&nbsp;высокая цена ошибки.
+    </p>
+
+    <div class="reel">
+      <a href="#work" class="reel__cta" data-i="reel_cta">Смотреть работы →</a>
+      <div class="reel__strip" id="reel"></div>
+      <span class="reel__scroll" data-i="reel_scroll">Листать <i>↓</i></span>
+    </div>
+  </div>
+
+</header>
+
+<section class="wrap"><div class="stats">
+  <div class="stat"><div class="stat__n">6</div><div class="stat__l" data-i="stat1">продуктов одной экосистемы</div></div>
+  <div class="stat"><div class="stat__n">13</div><div class="stat__l" data-i="stat2">разделов в&nbsp;крупнейшей платформе</div></div>
+  <div class="stat"><div class="stat__n">4/6</div><div class="stat__l" data-i="stat3">продуктов с&nbsp;ролевой моделью и&nbsp;правами доступа</div></div>
+  <div class="stat"><div class="stat__n">AI</div><div class="stat__l" data-i="stat4">платформа видеонаблюдения в&nbsp;проде</div></div>
+</div></section>
+
+<section class="sec wrap" id="work">
+  <div class="sec__h"><h2 data-i="work_h">Работы</h2><span data-i="work_note">нажмите, чтобы открыть кейс</span></div>
+  <div class="work" id="work-list"></div>
+</section>
+
+<section class="sec wrap" id="about">
+  <div class="sec__h"><h2 data-i="about_h">Обо&nbsp;мне</h2><span data-i="about_note">коротко</span></div>
+  <div class="about">
+    <div>
+      <p data-i="ab1">Продуктовый дизайнер. Работаю со&nbsp;сложными операционными системами&nbsp;—
+         теми, где одновременно несколько ролей, много данных и&nbsp;мало времени
+         на&nbsp;решение.</p>
+      <p data-i="ab2">В&nbsp;НПО «Панцирь» веду дизайн шести продуктов экосистемы Reforce.
+         Большинство из&nbsp;них существовали до&nbsp;меня и&nbsp;без&nbsp;документации,
+         поэтому половина работы&nbsp;— восстановить бизнес-процесс, и&nbsp;только
+         потом проектировать интерфейс заново.</p>
+      <p data-i="ab3">Решения защищаю данными: поведением пользователей из&nbsp;аналитики,
+         прототипами, результатами юзабилити-тестов.</p>
+      <p style="margin-top:22px"><a href="about.html" class="about__more" data-i="ab_more">Подробнее обо&nbsp;мне&nbsp;→</a></p>
+    </div>
+    <div id="skills"></div>
+  </div>
+</section>
+
+<section class="wrap" id="contact"><div class="contact">
+  <h2 data-i="cta_h">Открыта к&nbsp;диалогу</h2>
+  <p data-i="cta_p">Рассматриваю B2B-платформы и B2C-продукты&nbsp;— интереснее всего там, где
+     у&nbsp;пользователя сложный сценарий и&nbsp;высокая цена ошибки.
+     Готова к&nbsp;удалённому формату.</p>
+  <div class="links">
+    <a class="btn btn--f" href="mailto:nehihicoco@gmail.com">nehihicoco@gmail.com</a>
+    <a class="btn" href="https://t.me/nehihico" target="_blank" rel="noopener">Telegram</a>
+    <a class="btn" href="Lopatina-Angelina-CV.pdf" download data-i="cta_cv">Резюме PDF</a>
+  </div>
+</div>
+<div class="foot">
+  <span data-i="foot">Ангелина Лопатина · продуктовый дизайнер</span>
+  <span id="yr"></span>
+</div></section>
+
+</main>
+
+<div class="ov" id="ov"></div>
+<aside class="md" id="md" role="dialog" aria-modal="true" aria-label="Кейс">
+  <div class="md__bar"><b id="md-eyebrow"></b>
+    <button class="md__x" id="md-x" data-i="md_close">Закрыть ✕</button></div>
+  <div class="md__in" id="md-in"></div>
+</aside>
+
+<script>
+const IMG = 'img/';
+const T = {"ru": {"nav_work": "Работы", "nav_about": "Обо мне", "nav_cta": "Связаться", "eyebrow": "Product Designer · UX/UI Designer", "h1": "Проектирую системы,<br><span class=\"dim\">в&nbsp;которых работают</span><br><em>под&nbsp;давлением</em>", "sub": "<b>B2B-платформы и&nbsp;B2C-продукты:</b> диспетчеризация, мониторинг с&nbsp;AI, партнёрские расчёты, e-commerce. Там, где несколько ролей, плотные данные и&nbsp;высокая цена ошибки.", "aside": "Шесть продуктов экосистемы Reforce&nbsp;— от&nbsp;витрины до&nbsp;диспетчеризации выездов: мониторинг, партнёрская платформа, магазин, мобильный кабинет.", "reel_cta": "Смотреть работы →", "reel_scroll": "Листать", "stat1": "продуктов одной экосистемы", "stat2": "разделов в&nbsp;крупнейшей платформе", "stat3": "продуктов с&nbsp;ролевой моделью", "stat4": "платформа видеонаблюдения в&nbsp;проде", "work_h": "Работы", "work_note": "нажмите, чтобы открыть кейс", "about_h": "Обо&nbsp;мне", "about_note": "коротко", "ab1": "Продуктовый дизайнер. Работаю со&nbsp;сложными операционными системами&nbsp;— теми, где одновременно несколько ролей, много данных и&nbsp;мало времени на&nbsp;решение.", "ab2": "В&nbsp;НПО «Панцирь» веду дизайн шести продуктов экосистемы Reforce. Большинство из&nbsp;них существовали до&nbsp;меня и&nbsp;без&nbsp;документации, поэтому половина работы&nbsp;— восстановить бизнес-процесс, и&nbsp;только потом проектировать интерфейс заново.", "ab3": "Решения защищаю данными: поведением пользователей из&nbsp;аналитики, прототипами, результатами юзабилити-тестов.", "ab_more": "Подробнее обо&nbsp;мне&nbsp;→", "cta_h": "Открыта к&nbsp;диалогу", "cta_p": "Рассматриваю B2B-платформы и&nbsp;B2C-продукты&nbsp;— интереснее всего там, где у&nbsp;пользователя сложный сценарий и&nbsp;высокая цена ошибки. Готова к&nbsp;удалённому формату.", "cta_cv": "Резюме PDF", "foot": "Ангелина Лопатина · продуктовый дизайнер", "md_close": "Закрыть ✕", "sk": [["Специализация", "Сложные B2B-системы · Enterprise UX · Операционные платформы · Ролевые модели и права доступа (RBAC) · Интерфейсы для плотных данных · Модернизация legacy-систем · Проектирование AI-продуктов · Human-in-the-loop · B2C-продукты · E-commerce · Мобильные приложения"], ["Исследования", "UX-исследования · Глубинные интервью · Контекстное наблюдение · Юзабилити-тестирование · Продуктовые гипотезы · Конкурентный анализ · Анализ поведения пользователей (Яндекс Метрика, Вебвизор)"], ["Проектирование", "User flow · Screen flow · Информационная архитектура · CJM · Wireframes · Интерактивные прототипы · Адаптивный дизайн · Дизайн-системы · Компонентный подход"], ["Требования", "Сбор и формализация требований · Написание ТЗ · Спецификации для разработчиков · Бизнес- и системный анализ · Реверс-инжиниринг бизнес-процессов"], ["Процесс", "Полный цикл продуктового дизайна · Передача в разработку · HTML-прототипы · Дизайн-ревью · Работа с заказчиками и стейкхолдерами · Защита дизайн-решений"], ["AI в работе", "Проектирование AI-продуктов · Human-in-the-loop · Разметка зон детекции · AI-ассистированный процесс: исследование, спецификации, генерация вариантов"], ["Инструменты", "Figma · FigJam · Miro · Figma Make · Photoshop · Illustrator · Claude · ChatGPT · Codex · Leonardo AI · Recraft"]]}, "en": {"nav_work": "Work", "nav_about": "About", "nav_cta": "Get in touch", "eyebrow": "Product Designer · UX/UI Designer", "h1": "I design systems people<br><span class=\"dim\">have to operate</span><br><em>under pressure</em>", "sub": "<b>B2B platforms and B2C products:</b> dispatch, AI monitoring, partner settlements, e-commerce. Where several roles meet dense data and the cost of a mistake is high.", "aside": "Six products across the Reforce ecosystem&nbsp;— from the storefront to rapid-response dispatch: monitoring, partner platform, online store, mobile client app.", "reel_cta": "See the work →", "reel_scroll": "Scroll", "stat1": "products in one ecosystem", "stat2": "sections in the largest platform", "stat3": "products with a permission model", "stat4": "video surveillance platform, live", "work_h": "Work", "work_note": "click to open a case study", "about_h": "About", "about_note": "in short", "ab1": "Product designer. I work with complex operational systems&nbsp;— the kind where several roles, a lot of data and very little time all meet.", "ab2": "At NPO Pantsir I lead design across six products of the Reforce ecosystem. Most of them existed before me and came without documentation, so half the work is reconstructing the business process before designing the interface again.", "ab3": "I defend decisions with evidence: user behaviour from analytics, prototypes and usability testing results.", "ab_more": "More about me →", "cta_h": "Open to conversations", "cta_p": "I consider both B2B platforms and B2C products&nbsp;— what interests me most is where the user faces a complex scenario and the cost of a mistake is high. Open to remote work.", "cta_cv": "Resume PDF", "foot": "Angelina Lopatina · product designer", "md_close": "Close ✕", "sk": [["Specialisation", "Complex B2B systems · Enterprise UX · Operational platforms · Role-based access control (RBAC) · Data-dense interfaces · Legacy modernisation · AI product design · Human-in-the-loop · B2C products · E-commerce · Mobile apps"], ["Research", "User research · In-depth interviews · Contextual inquiry · Usability testing · Product hypotheses · Competitive analysis · Behavioural analytics (Yandex Metrica, session recordings)"], ["Design", "User flows · Screen flows · Information architecture · CJM · Wireframes · Interactive prototypes · Responsive design · Design systems · Component-based approach"], ["Requirements", "Requirements gathering and formalisation · Writing specifications · Developer handoff documentation · Business and systems analysis · Reverse-engineering business processes"], ["Process", "End-to-end product design · Developer handoff · HTML prototypes · Design QA · Working with clients and stakeholders · Defending design decisions"], ["AI at work", "AI product design · Human-in-the-loop · Detection zone configuration · AI-assisted process: research, specifications, option generation"], ["Tools", "Figma · FigJam · Miro · Figma Make · Photoshop · Illustrator · Claude · ChatGPT · Codex · Leonardo AI · Recraft"]]}};
+const EN = {
+"shop": {
+"name": "Reforce Online Store",
+"meta": "B2C, B2B · e-commerce",
+"stLabel": "live",
+"short": "Moving security service sales from phone calls to self-service. Found four drop-off points in the funnel through Yandex Metrica and session recordings — including a cart step that contradicted the business logic.",
+"tags": [
+"B2B",
+"B2C",
+"E-commerce",
+"Responsive",
+"Analytics"
+],
+"facts": [
+[
+"Role",
+"End-to-end: research, requirements, flows, screens, specifications"
+],
+[
+"Team",
+"4 developers, PM · no analyst"
+],
+[
+"Scope",
+"10 sections · 50+ screens"
+],
+[
+"Status",
+"v1 live, designing v2"
+]
+],
+"task": "Move security service sales from manager phone calls to self-service.",
+"body": "\n<h3>About the product</h3>\n<p>Reforce sells security as a service: the customer picks a package, gets connected within a day, then manages and pays for everything through an app. Before the store existed, every sale went through a salesperson on the phone.</p>\n<p>Customers range from apartment owners to national retail chains and banks. A single interface had to serve both: a private customer needs to pick a kit and check out quickly, while a company needs legal details, contracts and approvals.</p>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><span class=\"badge badge--now\">After</span><img loading=\"lazy\" src=\"img/shop/home-after.webp\" alt=\"Home page\"></div><figcaption><b>Home page — desktop</b>Choosing a solution by property type moved to the first screen: visitors immediately understand what is sold and who it is for</figcaption></figure></div>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><span class=\"badge badge--now\">After</span><img loading=\"lazy\" src=\"img/shop/catalog-after-m.webp\" alt=\"Catalogue\"></div><figcaption><b>Catalogue — mobile</b>Filters by protection type, price and kit contents visible without leaving the page</figcaption></figure></div>\n\n<h3>What the data showed</h3>\n<p>People were not reaching checkout. I went into Yandex Metrica and its session recording tool, and in parallel worked through complaints and talked to people who dealt with the platform daily.</p>\n<p>Four drop-off points turned up:</p>\n<ul>\n  <li><b>On arrival</b> — visitors landed on the site and could not tell what the product was or why they should choose it</li>\n  <li><b>On the product page</b> — too little information to commit to a purchase</li>\n  <li><b>In the cart</b> — an extra step that should never have existed</li>\n  <li><b>At checkout</b> — too many fields to fill in</li>\n</ul>\n\n<h3>The finding that made the digging worth it</h3>\n<p><b>This product does not need a cart.</b></p>\n<p>We had used the standard e-commerce pattern: product page → add to cart → proceed to checkout. Familiar, expected, nobody questioned it.</p>\n<p>But the business rules allow <b>only one kit per property</b>. A cart, invented for collecting several items, was collecting nothing. It was pure friction — an extra screen between the decision and the checkout.</p>\n<div class=\"md__note\">A textbook mistake: taking a familiar pattern without checking it against how the business actually works. You cannot spot this in a mockup — only in behaviour.</div>\n\n<h3>The cart we removed</h3>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><span class=\"badge badge--cut\">Removed</span><img loading=\"lazy\" src=\"img/shop/cart-before.webp\" alt=\"Cart, desktop\"></div><figcaption><b>Cart — desktop</b>The step existed because every online store has one. Here it collected nothing: only one kit can be ordered per property</figcaption></figure></div>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><span class=\"badge badge--cut\">Removed</span><img loading=\"lazy\" src=\"img/shop/cart-before-m.webp\" alt=\"Cart, mobile\"></div><figcaption><b>Cart — mobile</b>On a phone the extra screen cost even more: two taps between decision and checkout</figcaption></figure></div>\n\n<h3>Checkout: before and after</h3>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><span class=\"badge badge--was\">Before</span><img loading=\"lazy\" src=\"img/shop/checkout-before.webp\" alt=\"Checkout before\"></div><figcaption><b>Checkout — before</b>A long form: many fields at once, no sense of how much is left</figcaption></figure><figure><div class=\"frame\"><span class=\"badge badge--now\">After</span><img loading=\"lazy\" src=\"img/shop/checkout-after.webp\" alt=\"Checkout after\"></div><figcaption><b>Checkout — after</b>The path is broken into steps, only essential fields up front, everything else after the request is confirmed</figcaption></figure></div>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><span class=\"badge badge--was\">Before</span><img loading=\"lazy\" src=\"img/shop/checkout-before-m.webp\" alt=\"Checkout mobile\"></div><figcaption><b>Checkout — mobile</b>The same form on a phone</figcaption></figure><figure><div class=\"frame\"><span class=\"badge badge--was\">Before</span><img loading=\"lazy\" src=\"img/shop/product-before-m.webp\" alt=\"Product page\"></div><figcaption><b>Product page</b>Not enough information to commit to a purchase</figcaption></figure><figure><div class=\"frame\"><span class=\"badge badge--now\">After</span><img loading=\"lazy\" src=\"img/shop/order-after.webp\" alt=\"Request submitted\"></div><figcaption><b>Request submitted</b></figcaption></figure></div>\n\n<h3>How I defended it</h3>\n<p>My first attempts to change the flow ran into the answer that this was a matter of taste and there was no point. Arguments based on competitor research did not work.</p>\n<p>What did work was bringing user behaviour into the room. Not \"I think the cart is unnecessary\", but \"here are the session recordings, here are the numbers, people are not adding the item and they leave\". After that the cart logic changed and the checkout steps were simplified.</p>\n<div class=\"md__q\">When the decision sits with someone who is not deep in UX, arguing about what is right loses. The only thing that wins is what is visible on screen: how real people actually behave.</div>\n\n<h3>What was hard</h3>\n<p>Not everything got through. For the second version I proposed running usability testing; it was not approved, on the grounds that it was not necessary. I documented the risks and carried on with what I had.</p>\n<p>You cannot push everything through, and I learned to separate \"I need to bring more evidence here\" from \"this decision is made, my job is to record the risk and move on\".</p>"
+},
+"mobile": {
+"name": "Reforce Mobile — client app",
+"meta": "B2B, B2C · mobile · May — July 2026",
+"stLabel": "in development",
+"short": "A complete new design for the app. Hierarchy built around stress: arming the property with three layers of protection against accidental taps, alarm banners, fast rapid-response dispatch.",
+"tags": [
+"B2B",
+"B2C",
+"Mobile",
+"Redesign"
+],
+"facts": [
+[
+"Role",
+"End-to-end — the entire new design of the app"
+],
+[
+"Team",
+"Backend, frontend, PM"
+],
+[
+"Timeline",
+"May — July 2026"
+],
+[
+"Status",
+"Design complete, in development"
+]
+],
+"task": "Rebuild the app so it can be used in the middle of an alarm — when seconds count.",
+"body": "\n<h3>What was wrong with the first version</h3>\n<p>The app had been designed as an ordinary client account: sections, navigation, everything in its place. The problem is that people open it not only to pay a bill, but also when a sensor has just gone off at home.</p>\n<ul>\n  <li>An overloaded home screen with no hierarchy</li>\n  <li>The arm/disarm control was not the primary element</li>\n  <li>Rapid response, cameras, events and devices were buried in navigation — extra taps when seconds count</li>\n  <li>No visual distinction between routine actions (payment) and emergency ones (alarm)</li>\n</ul>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><span class=\"badge badge--was\">Before</span><img loading=\"lazy\" src=\"img/mobile/before-home-1.webp\" alt=\"Before\"></div><figcaption><b>Home screen — before</b>Blocks of equal weight, the property status gets lost, arming and dispatch buried in navigation</figcaption></figure><figure><div class=\"frame\"><span class=\"badge badge--now\">After</span><img loading=\"lazy\" src=\"img/mobile/home-new.webp\" alt=\"After\"></div><figcaption><b>Home screen — after</b>\"Armed\" status as the visual anchor, arm and disarm right below it, rapid response as a red card</figcaption></figure></div>\n\n<h3>The design principle</h3>\n<div class=\"md__q\">The user should register the status of their property before they realise they are reading.</div>\n<p>A hero card showing \"Armed\" became the visual anchor of the whole screen. Not one block among many, but the first thing the eye lands on.</p>\n\n<h3>The decision I am proud of</h3>\n<p>Arming and disarming is a consequential action. Two requirements pull against each other here: an accidental tap is unacceptable, but hunting for the control while under stress is equally unacceptable.</p>\n<p>I broke it into steps:</p>\n<div class=\"md__flow\">control visible in the hero card\n   → tap opens a sheet\n      → choose scope: whole property or specific zones\n         → enter PIN\n            → confirm</div>\n<p>The control is in plain sight, but there are three barriers between intent and action. Fast for someone who really means it, impossible to trigger by accident.</p>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/sections-new.webp\" alt=\"Zones\"></div><figcaption><b>Step 1 — choosing scope</b>Property zones with sensor status: you can see exactly what is being armed</figcaption></figure><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/arm-pin-new.webp\" alt=\"PIN\"></div><figcaption><b>Step 2 — PIN confirmation</b>Whole property or selected zones, then the code</figcaption></figure></div>\n\n<h3>Emergency versus routine</h3>\n<p>Paying a bill and calling a rapid response unit are actions of very different weight, yet in the first version they looked the same. I separated them by colour and by mechanics: dispatch is the only red card on the screen, and the only action with a countdown.</p>\n<p>Five seconds to confirm solves two problems at once: it guards against an accidental tap, and it lets the user cancel if the alarm turns out to be false. A crew is dispatched to a real address, and the cost of a mistake here is not in the interface — it is on the road.</p>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/gbr-new.webp\" alt=\"Dispatch\"></div><figcaption><b>Rapid response dispatch</b>Property address, five-second countdown, cancel sitting next to confirm</figcaption></figure><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/theme-new.webp\" alt=\"Themes\"></div><figcaption><b>Appearance</b>Three themes plus light or dark mode: the app is used both by day and at night</figcaption></figure></div>\n\n<h3>Sign-in and settings</h3>\n<p>Phone-number authentication with no passwords: an SMS code with a resend timer. Settings include a passcode and Face ID, because this app controls the security of a real property.</p>\n<div class=\"ba ba--m\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/auth-phone.webp\" alt=\"Sign in\"></div><figcaption><b>Sign in by phone</b></figcaption></figure><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/auth-code.webp\" alt=\"Code\"></div><figcaption><b>Code confirmation</b></figcaption></figure><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/mobile/settings-new.webp\" alt=\"Settings\"></div><figcaption><b>Settings</b>Passcode and Face ID in their own block</figcaption></figure></div>"
+},
+"response": {
+"name": "Response Service",
+"meta": "B2B · legacy · MVP · dispatch platform",
+"stLabel": "live",
+"short": "A full replacement of a legacy platform for rapid response units: new backend and new interface. Field research at operators' workstations, dark theme for night shifts, a design system rolled out along the way.",
+"tags": [
+"B2B",
+"Legacy",
+"Design system",
+"RBAC",
+"Research"
+],
+"facts": [
+[
+"Role",
+"Research, information architecture, interface, design system"
+],
+[
+"Users",
+"Rapid response unit operators"
+],
+[
+"Research",
+"10 operators · contextual inquiry"
+],
+[
+"Timeline",
+"2024–2025"
+]
+],
+"task": "Replace an outdated system with a new one, built for people who work at night and decide in seconds.",
+"body": "\n<h3>What this project was</h3>\n<p>The first version had been built long ago and had hit its technical limits. The decision was not to patch it but to rewrite it entirely — backend and interface. My job was to design the new interface as an MVP: not everything at once, but the parts without which an operator cannot work.</p>\n<p>Formally this is a redesign, but in practice the product was rebuilt from the ground up, starting from how operators actually work rather than from what the old version happened to contain.</p>\n\n<h3>How I gathered context</h3>\n<p>I did not invite operators to an interview room — <b>I went to their workstations</b> and watched them work under real conditions.</p>\n<p>That gave me what a meeting-room conversation never does. Operators work mostly at night. Incidents happen without warning. Between the signal and the decision there are seconds. A person in that state does not read an interface, they snatch fragments from it.</p>\n<p>Both the dark theme by default — light remains a toggle for daytime roles such as dispatchers and managers — and the priorities in the hierarchy followed directly from that: not \"what belongs at the top logically\", but \"what the eye must catch first at four in the morning\".</p>\n<p>In total I collected feedback from 10 operators.</p>\n\n<h3>What was wrong</h3>\n<ul>\n  <li>Card statuses were not where the eye looks for them</li>\n  <li>The crew list had no grouping logic</li>\n  <li>Inconsistent buttons cluttered the interface</li>\n  <li>Operators spent time hunting for information — critical during a live incident</li>\n</ul>\n<div class=\"shots\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/response/glavnaya-stranica.webp\" alt=\"Kanban\"><figcaption>Kanban: statuses at the top of the cards, consistent button styling</figcaption></figure></div>\n\n<h3>What I changed</h3>\n<p><b>Kanban.</b> Statuses moved to the top of the cards for fast scanning. Crew number and departure time given more weight. Time en route attached directly to the crew number to remove extra clicks. The crew list regrouped by meaning.</p>\n<p>Buttons were brought to a single style and <b>deliberately toned down</b> — the operator's primary action is filling in the report, and nothing else should compete with it for attention.</p>\n<p><b>Dispatch history.</b> Filters simplified, redundant parameters removed, quick status filters moved into a dropdown. Everything that does not affect the operator's job was stripped from the table.</p>\n<p><b>Reporting.</b> The old modal was so large it required scrolling, and to review a finished report you had to go back to the board and find the button again. I replaced it with a compact side panel with properly grouped fields — the operator fills in the report without losing sight of the board.</p>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/response/zapolnenie-otcheta.webp\" alt=\"Report\"><figcaption>Report: a side panel instead of a modal</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/response/filtr.webp\" alt=\"Filters\"><figcaption>Dispatch history: simplified filters</figcaption></figure></div>\n<p><b>Design system.</b> Introduced along the way — it sped up development and removed the inconsistency.</p>\n<p><b>Roles and access.</b> Operators are not the only users: some actions require dispatcher confirmation. I designed the split of permissions between roles so that each sees their own work and confirmations do not get lost in the general flow.</p>\n\n<h3>Route: what happened between the signal and the property</h3>\n<p>\"Left and arrived\" is not enough of a report: dispatchers and partners need to know where the crew actually went. The route is shown on a map by checkpoint, with start and end times for each.</p>\n<p>Map and table live in one modal with tabs — Details, Route, Report — so that reviewing a single mission does not fall apart across three screens.</p>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/response/missions-route.webp\" alt=\"Mission history and route\"></div><figcaption><b>Mission history and route</b>A filterable table of dispatches, with the checkpoint route map and timings on top</figcaption></figure></div>\n\n<h3>Shift handover</h3>\n<p>A shift is not handed over verbally. The report records both shifts by name, any overrun of the planned time is highlighted separately, and the condition of the team, equipment and vehicle is confirmed with photographs.</p>\n<p>The dispatcher either confirms the handover or sends it back for correction — the same principle as in the other products: the decision stays with a person, the system only gathers data and surfaces discrepancies.</p>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/response/shift-report.webp\" alt=\"Shift handover report\"></div><figcaption><b>Shift handover report</b>Outgoing and incoming shifts, photo confirmation across three categories, time overrun given its own accent</figcaption></figure></div>\n\n<h3>Group overview</h3>\n<p>A separate layer for people who look not at a single dispatch but at the whole network of partner security firms. A 24-hour timeline: for each unit you can see whether the handover happened, whether a new shift is open and whether the crew is fully staffed.</p>\n<p>Colour here carries meaning rather than decoration: green is normal, amber means understaffed, red means the handover did not happen. Problem units are found by eye, without reading.</p>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/response/groups-summary.webp\" alt=\"Group overview\"></div><figcaption><b>Group overview</b>A 24-hour timeline across all of a partner's units, crew status and dispatcher confirmation timings</figcaption></figure></div>\n\n<h3>Mission management</h3>\n<p>Not every dispatch is an alarm. Some are scheduled: routine property checks, inspections, planned rounds. A separate calendar with recurring missions was built for those.</p>\n<p>Recurrence rules are exactly where settings turn into a swamp. I built it step by step and added a line reading \"Result: repeat every Monday\" — the user sees the outcome in plain words before pressing create.</p>\n<div class=\"ba ba--d\"><figure><div class=\"frame\"><img loading=\"lazy\" src=\"img/response/missions-calendar.webp\" alt=\"Mission calendar\"></div><figcaption><b>Mission calendar and recurrence rule</b>Creating a scheduled mission: type, unit, checkpoint, photo requirements, tasks. The recurrence rule is spelled out in plain language</figcaption></figure></div>\n\n<h3>How I defended the decisions</h3>\n<p>Every change was shown through a prototype: the old screen next to the new one.</p>\n<p>The argument was never \"I like it this way\". It was <b>\"an operator under stress will take three actions instead of seven\"</b>. Where needed, I translated it into business terms: faster response — fewer mistakes — less risk for the company.</p>\n\n<h3>Outcome</h3>\n<p>Positive feedback from operators and from the client. The product became a core internal system.</p>"
+},
+"securige": {
+"name": "Securige Vision",
+"meta": "B2B, B2C · AI · legacy",
+"stLabel": "live",
+"short": "An AI video surveillance platform: the system finds threats, the operator confirms them and decides whether to dispatch a response unit. I rebuilt the interface of a legacy platform end to end — five sections, including the permission model and detection zones.",
+"tags": [
+"B2B",
+"B2C",
+"AI",
+"Human-in-the-loop",
+"RBAC",
+"Legacy"
+],
+"facts": [
+[
+"Role",
+"End-to-end redesign: research, architecture, interface, design QA"
+],
+[
+"Users",
+"Security operators and system administrators"
+],
+[
+"Scope",
+"5 sections rebuilt"
+],
+[
+"Status",
+"Live"
+]
+],
+"task": "Rebuild the interface of a video surveillance platform where AI finds threats and a human decides whether to dispatch a response unit.",
+"body": "\n<h3>About the product</h3>\n<p>The system analyses video streams and identifies potential threats on its own. The operator receives an alert, confirms it, and decides whether to dispatch a rapid response unit. The final decision is deliberately left to a person.</p>\n<p>Five sections: Alerts, Properties, Cameras, Users, Server. The platform existed before me — I rebuilt the interface entirely.</p>\n<p>It started out as a business product, but as it grew the audience expanded to private customers as well. That added a requirement the original version never had: the same interface has to make sense both to a trained operator at a security firm and to someone watching the cameras at home.</p>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/securige/tablica-obektov22.webp\" alt=\"Properties\"><figcaption>Properties: a table built for fast scanning</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/securige/tablica-kamer.webp\" alt=\"Cameras\"><figcaption>Cameras: previews and status</figcaption></figure></div>\n\n<h3>Where I started</h3>\n<p>I got the brief and did not open Figma. First I went through the existing version, the company's other products and the competitors in the space: what already works, what hurts, what to carry over and what to rebuild.</p>\n<p>Then I went to the operators. I watched how they work and asked questions.</p>\n<p>The main takeaway: <b>reaction speed is critical</b>. An operator should never have to hunt for a control or switch between sections. Everything that matters has to be in front of them immediately. That principle ran through all five sections.</p>\n\n<h3>The argument that testing settled</h3>\n<p>Access permissions in this system are complicated: an administrator has properties, properties contain cameras, and permissions can differ for each camera. This has to be configured not for one person but for dozens.</p>\n<p><b>The option my colleagues argued for.</b> One large checkbox matrix: rows for properties and cameras, columns for permissions. Literally hundreds of checkboxes on screen. The main argument: every competitor without exception does it this way.</p>\n<p><b>The option I proposed.</b> Step-by-step selection instead of a matrix:</p>\n<div class=\"md__flow\">access to a property or a camera?\n   → camera\n      → list of cameras, select the ones needed\n         → permissions: 5 checkboxes\n            → done</div>\n<p>Instead of hundreds of elements on screen, five at a time — and only the ones relevant to the current step.</p>\n<p><b>Why \"the competitors do it this way\" is not an argument.</b> I went through the competitors' solutions and saw that the checkbox matrix there is not the result of design; it is the result of building an interface around the data structure rather than the user's task. Copying someone else's solution just because it is common means inheriting their mistakes too.</p>\n<p>I was told I was reinventing the wheel and that differing sharply from competitors was risky. The argument stalled.</p>\n<p><b>What I did.</b> I built both prototypes in full — mine and the one my colleagues were defending. Then I ran usability testing with the people who would actually use it.</p>\n<table>\n  <tr><th></th><th>Checkbox matrix</th><th>Step-by-step</th></tr>\n  <tr><td><b>Participants</b></td><td>could not cope, refused to finish the test</td><td>configured 5 users in a couple of minutes</td></tr>\n  <tr><td><b>Reaction</b></td><td>rejection, unwillingness to work with the interface</td><td>managed immediately, without explanation</td></tr>\n</table>\n<p>Participants abandoning the task is a result in itself. If someone drops a task in a test, where nobody is rushing or obstructing them, in real work they will find a way around it.</p>\n<div class=\"md__q\">How common a solution is does not make it good — often it just means nobody has revisited it. And when an argument stalls on opinions, the shortest route is not to out-argue anyone but to build both options and let users answer for you.</div>\n<div class=\"shots\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/securige/redaktirovanie-plzovatelya.webp\" alt=\"Permissions\"><figcaption>Permission setup: step-by-step selection instead of a checkbox matrix</figcaption></figure></div>\n<p>It was the most demanding task of my time here — and the one after which the question of whether the team needed a designer stopped coming up.</p>\n\n<h3>How the AI works in the interface</h3>\n<p><b>Alerts.</b> The system analyses the video stream and finds suspicious events on its own. When an alert fires, <b>video from the scene is displayed automatically</b> — the operator does not have to search or navigate anywhere, the event comes to them.</p>\n<p>Then two decisions in a row, both belonging to the human:</p>\n<div class=\"md__flow\">AI detects an event\n   → automatically shows the video to the operator\n      → operator confirms or dismisses the alert\n         → if confirmed — decides whether to dispatch a unit</div>\n<p><b>The key decision: the operator has a dismiss button.</b> The system proposes rather than dictates. AI takes on what a human physically cannot do — watching every camera continuously. The human takes on what the model cannot — judging context and carrying responsibility for sending out a real crew.</p>\n<p><b>Detection zones.</b> In the Cameras section, an administrator marks the areas the system should watch directly on the preview. This is the point where a human directs the model's attention: without it the algorithm would react to everything, including passing cars and trees, and operators would quickly stop trusting the alerts. Configuring zones is, in effect, the interface for fighting false positives.</p>\n<div class=\"shots\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/securige/oblast-detekcii.webp\" alt=\"Detection zones\"><figcaption>Marking detection zones: the human directs the model's attention</figcaption></figure></div>\n\n<h3>Complexity that did not belong in the product</h3>\n<p>The Server section was built for managing multiple servers, with navigation through a chain of modal windows. The logic made sense: scalability, in case there are ever many servers.</p>\n<p>Testing showed that in practice exactly one is used. Always.</p>\n<p>I rebuilt the section around that reality — removed the extra layers and brought everything into a single dashboard. Designing for a scenario that does not exist means paying in interface complexity for an imaginary future.</p>\n<div class=\"shots\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/securige/server.webp\" alt=\"Server\"><figcaption>Server: one dashboard instead of a chain of modals</figcaption></figure></div>"
+},
+"prm": {
+"name": "PRM — partner platform",
+"meta": "B2B · legacy · 13 sections",
+"stLabel": "maintenance",
+"short": "A portal for dealers and installation companies: a dashboard with dispatch statistics, financial settlements, tariffs and reference data. I rebuilt all 13 sections of a legacy system that had been assembled without a designer.",
+"tags": [
+"B2B",
+"Legacy",
+"Dashboards",
+"Finance",
+"RBAC"
+],
+"facts": [
+[
+"Role",
+"End-to-end design plus establishing the design process in the team"
+],
+[
+"Team",
+"Backend, frontend, PM"
+],
+[
+"Scope",
+"13 sections — all rebuilt"
+],
+[
+"Timeline",
+"Project since 2022 · leading design since 2023"
+]
+],
+"task": "Rebuild a portal that developers had been assembling without designers for two years, and establish design practice in the company at the same time.",
+"body": "\n<h3>About the product</h3>\n<p>A platform for managing relationships with partners: dealers, installation companies and partner outlets. A partner joins Reforce with their own resources — a response crew or an installation team — and receives a flow of work. The system covers the whole cycle: registration, verification, documents, settlements and performance statistics.</p>\n<p>Three roles work in it simultaneously: company owners, operators and managers.</p>\n<table>\n  <tr><th>Area</th><th>What it handles</th></tr>\n  <tr><td><b>Partner dashboard</b></td><td>Status, type, contacts · financial summary · property activity · <b>dispatch statistics: volume, processing status, average response time</b></td></tr>\n  <tr><td><b>Properties</b></td><td>The partner's properties, details, contract changes, service configuration</td></tr>\n  <tr><td><b>Dispatch monitoring</b></td><td>Dispatch table, reports, photo reports from properties</td></tr>\n  <tr><td><b>Finance</b></td><td>Charges, payments, arrears, statements, mutual settlements</td></tr>\n  <tr><td><b>Tariffs and reference data</b></td><td>Tariff plans, service, zone and protection-type directories, contract records</td></tr>\n  <tr><td><b>People and counterparties</b></td><td>Registration, assignment of roles and permissions</td></tr>\n</table>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/dashbord1.webp\" alt=\"Dashboard\"><figcaption>Dashboard: dispatch summary and average response time</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/moi-vyezdy.webp\" alt=\"Dispatches\"><figcaption>Dispatch monitoring</figcaption></figure></div>\n<p>The <b>finance module</b> is a difficulty of its own. Mutual settlements between the platform and a partner, statements, arrears: data where an interface mistake costs money and the tables do not fit on screen.</p>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/tablica-vzaimoraschety.webp\" alt=\"Settlements\"><figcaption>Mutual settlements: dense tables built for real volumes</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/tablica-akt.webp\" alt=\"Statements\"><figcaption>Statements and charges</figcaption></figure></div>\n\n<h3>What I inherited</h3>\n<p>The product had existed since 2022. The design in it had been done by developers — no designer, no flows, no system. The interface had grown as features were added.</p>\n<p>A separate problem: <b>the business process was documented nowhere</b>. There was no document explaining how the system worked or why it worked that way.</p>\n\n<h3>The hardest part of the work</h3>\n<p>I reconstructed the product's logic from meetings. I gathered people, asked questions, and assembled the picture piece by piece: who does what, in what order, what depends on what, why it is this way and not another. Some of the answers contradicted each other, and that had to be untangled too.</p>\n<p>Only once the process was clear could I lay a new interface over it without breaking what already worked.</p>\n<p>It was the hardest thing I have done and it turned out to be the most useful skill I have gained. I later qualified in business and systems analysis, largely because I was already doing it in practice.</p>\n\n<h3>What changed in how the team works</h3>\n<p>Separately from the screens themselves, I changed how design gets done in the company:</p>\n<table>\n  <tr><th>Before</th><th>After</th></tr>\n  <tr><td>A hand-drawn UI kit</td><td>A design system shared across every product in the ecosystem</td></tr>\n  <tr><td>Interfaces designed as development went along</td><td>User flows and information architecture introduced</td></tr>\n  <tr><td>Decisions discussed after the code was written</td><td>Sign-off before code</td></tr>\n</table>\n<p>The side effect mattered more than the intended one: the products across the ecosystem started to look like a single platform rather than a collection of separate systems.</p>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/spravochnik.webp\" alt=\"Reference data\"><figcaption>Reference data: tariffs, zones, protection types</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/prm/fotootchet.webp\" alt=\"Photo report\"><figcaption>Photo report from a dispatch</figcaption></figure></div>\n\n<h3>Outcome</h3>\n<p>All 13 sections rebuilt. The product is live and now in maintenance — only small refinements remain.</p>"
+},
+"admin": {
+"name": "Reforce admin panel",
+"meta": "B2B · desktop and mobile",
+"stLabel": "maintenance",
+"short": "The connective layer between the storefront and the company's internal processes: request validation, counterparty management, product catalogue. Desktop and mobile — the latter for managers working on site.",
+"tags": [
+"B2B",
+"Admin panel",
+"RBAC",
+"Desktop + mobile"
+],
+"facts": [
+[
+"Role",
+"End-to-end design"
+],
+[
+"Users",
+"Reforce administrators and managers"
+],
+[
+"Scope",
+"3 sections · 2 interface versions"
+],
+[
+"Notable",
+"The mobile version is built for working on site"
+]
+],
+"task": "Connect the storefront to the company's internal infrastructure — and give managers a tool that works not only at a desk but in a customer's flat.",
+"body": "\n<h3>About the product</h3>\n<p>The platform automates internal processes: managing counterparties and people, processing requests, building the product catalogue.</p>\n<p>Its central role is being the <b>connective layer between the online store and the internal infrastructure</b>. A customer submits a request on the storefront, it arrives here, a manager checks it, corrects it if needed and assigns an installation team. The products a buyer sees in the store are also created here. Without this layer the store would be a storefront disconnected from how the company actually operates.</p>\n\n<h3>Three sections</h3>\n<p><b>People.</b> Managing users and roles: assigning counterparties, configuring access to properties and contracts, editing records.</p>\n<p><b>Request validation.</b> A customer orders a security kit → the manager checks the details → makes corrections or sends it back → assigns an installation team. One flow has to work equally well for a private customer and for a company with contracts and approvals.</p>\n<p><b>Products.</b> Managers create and edit product records, fill in specifications and images, and prepare items for publication. The parameters set here directly shape the storefront.</p>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/admin/persony.webp\" alt=\"People\"><figcaption>People: users, roles, access permissions</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/admin/zayavka-zapolnena-klientom.webp\" alt=\"Request\"><figcaption>Validating a request submitted by a customer</figcaption></figure></div>\n\n<h3>The UX problems I solved</h3>\n<ul>\n  <li><b>Reducing load</b> for administrators working with large volumes of data — tables, records, directories</li>\n  <li><b>Simplifying complex scenarios</b> through step-by-step interactions instead of hundred-field forms</li>\n  <li><b>A flexible permission and role architecture</b></li>\n  <li><b>A single processing flow</b> for both consumer and business requests</li>\n</ul>\n<div class=\"shots shots--2\"><figure class=\"shot\"><img loading=\"lazy\" src=\"img/admin/kartochka-kontragenta.webp\" alt=\"Counterparty\"><figcaption>Counterparty record</figcaption></figure><figure class=\"shot\"><img loading=\"lazy\" src=\"img/admin/sozdat-tovar.webp\" alt=\"Product\"><figcaption>Creating a product: these parameters shape the storefront</figcaption></figure></div>\n\n<h3>The non-obvious part of the brief</h3>\n<p>Admin panels are almost always designed for a desk: a big screen, both hands, a calm environment. That did not hold here — <b>managers often complete an order on site, standing in the customer's flat</b>.</p>\n<p>So the mobile version is not a stripped-down copy of the desktop one but a separate scenario: one hand, a small screen, a customer waiting beside you, no room to hunt for the right field.</p>\n\n<h3>Outcome</h3>\n<p>Both versions are live; the product is in maintenance.</p>"
+}
+};
+
+
+const P = [
+{
+  id:'shop', n:'01', name:'Онлайн-магазин Reforce', st:'ok', stLabel:'в&nbsp;проде',
+  meta:'B2C, B2B · e-commerce',
+  cover:IMG+'shop/home-after.webp', device:'web',
+  short:'Перевод продажи охранных услуг из&nbsp;менеджерских звонков в&nbsp;самообслуживание. Нашла четыре точки отвала в&nbsp;воронке через Яндекс Метрику и&nbsp;Вебвизор&nbsp;— включая шаг корзины, который противоречил бизнес-логике.',
+  tags:['B2B','B2C','E-commerce','Адаптив','Аналитика'],
+  facts:[['Роль','Полный цикл: исследование, требования, флоу, макеты, спецификации'],
+         ['Команда','4&nbsp;разработчика, PM · без&nbsp;аналитика'],
+         ['Объём','10&nbsp;разделов · 50+ макетов'],
+         ['Статус','v1 в&nbsp;проде, проектирую v2']],
+  task:'Перевести продажу охранных услуг из&nbsp;менеджерских звонков в&nbsp;самообслуживание.',
+  body:`
+<h3>Что за&nbsp;продукт</h3>
+<p>Reforce продаёт охрану как&nbsp;сервис: клиент подбирает решение, подключается за&nbsp;день, управляет и&nbsp;платит через приложение. До магазина продажа шла через менеджеров по&nbsp;звонку&nbsp;— каждая сделка требовала человека на&nbsp;телефоне.</p>
+<p>Клиенты&nbsp;— от&nbsp;владельцев квартир до&nbsp;федерального ритейла и&nbsp;банков. Один интерфейс должен обслуживать оба сценария: физлицу нужно быстро выбрать комплект и&nbsp;оформить, юрлицу&nbsp;— провести юридические данные, договоры и&nbsp;согласования.</p>
+<div class="ba ba--d"><figure><div class="frame"><span class="badge badge--now">Стало</span><img loading="lazy" src="${IMG}shop/home-after.webp" alt="Главная — десктоп"></div><figcaption><b>Главная — десктоп</b>Подбор решения по&nbsp;типу объекта вынесен на&nbsp;первый экран: пользователь сразу понимает, что&nbsp;продаётся и&nbsp;кому</figcaption></figure></div><div class="ba ba--m"><figure><div class="frame"><span class="badge badge--now">Стало</span><img loading="lazy" src="${IMG}shop/catalog-after-m.webp" alt="Каталог — мобильный"></div><figcaption><b>Каталог — мобильный</b>Фильтры по&nbsp;типу защиты, цена и&nbsp;состав комплекта видны без&nbsp;перехода</figcaption></figure></div>
+
+<h3>Что показали данные</h3>
+<p>Пользователи не&nbsp;доходили до&nbsp;оформления. Я пошла в&nbsp;Яндекс Метрику и&nbsp;Вебвизор смотреть записи сессий, параллельно разбирала жалобы и&nbsp;говорила с&nbsp;людьми, работавшими на&nbsp;платформе.</p>
+<p>Нашлось четыре точки отвала:</p>
+<ul>
+  <li><b>На входе</b>&nbsp;— человек попадал на&nbsp;сайт и&nbsp;не&nbsp;понимал, что&nbsp;это за&nbsp;продукт и&nbsp;почему выбрать именно его</li>
+  <li><b>В карточке</b>&nbsp;— слишком мало информации, чтобы решиться на&nbsp;покупку</li>
+  <li><b>В корзине</b>&nbsp;— лишний шаг, которого вообще не&nbsp;должно было существовать</li>
+  <li><b>В оформлении</b>&nbsp;— требовалось ввести слишком много данных</li>
+</ul>
+
+<h3>Находка, ради которой стоило копать</h3>
+<p><b>Корзина в&nbsp;этом продукте не&nbsp;нужна.</b></p>
+<p>Мы использовали стандартный e-commerce паттерн: карточка → добавить в&nbsp;корзину → перейти к&nbsp;оформлению. Привычно, знакомо, никто не&nbsp;задавал вопросов.</p>
+<p>Но по&nbsp;бизнес-логике на&nbsp;один объект можно оформить <b>только один комплект</b>. Корзина, придуманная для&nbsp;того, чтобы копить несколько товаров, здесь не&nbsp;копила ничего. Она была чистым трением&nbsp;— лишний экран между решением и&nbsp;оформлением.</p>
+<div class="md__note">Это классическая ошибка: взяли привычный паттерн, не&nbsp;сверив с&nbsp;тем, как&nbsp;устроен бизнес. Заметить её&nbsp;из&nbsp;макета невозможно&nbsp;— видно только в&nbsp;поведении.</div>
+<h3>Корзина, которой не&nbsp;стало</h3><div class="ba ba--d"><figure><div class="frame"><span class="badge badge--cut">Убрано</span><img loading="lazy" src="${IMG}shop/cart-before.webp" alt="Корзина — десктоп"></div><figcaption><b>Корзина — десктоп</b>Шаг существовал, потому что&nbsp;так устроен любой интернет-магазин. Здесь он&nbsp;не&nbsp;копил ничего: на&nbsp;объект оформляется только один комплект</figcaption></figure></div><div class="ba ba--m"><figure><div class="frame"><span class="badge badge--cut">Убрано</span><img loading="lazy" src="${IMG}shop/cart-before-m.webp" alt="Корзина — мобильный"></div><figcaption><b>Корзина — мобильный</b>На&nbsp;телефоне лишний экран стоил дороже: два тапа между решением и&nbsp;оформлением</figcaption></figure></div><h3>Оформление: до&nbsp;и&nbsp;после</h3><div class="ba ba--d"><figure><div class="frame"><span class="badge badge--was">Было</span><img loading="lazy" src="${IMG}shop/checkout-before.webp" alt="Оформление — было"></div><figcaption><b>Оформление — было</b>Длинная форма: много полей сразу, непонятно, сколько ещё&nbsp;осталось до&nbsp;конца</figcaption></figure><figure><div class="frame"><span class="badge badge--now">Стало</span><img loading="lazy" src="${IMG}shop/checkout-after.webp" alt="Оформление — стало"></div><figcaption><b>Оформление — стало</b>Путь разбит на&nbsp;шаги, обязательный минимум полей, остальное — после подтверждения заявки</figcaption></figure></div><div class="ba ba--m"><figure><div class="frame"><span class="badge badge--was">Было</span><img loading="lazy" src="${IMG}shop/checkout-before-m.webp" alt="Оформление — мобильный"></div><figcaption><b>Оформление — мобильный</b>Та&nbsp;же форма на&nbsp;телефоне</figcaption></figure><figure><div class="frame"><span class="badge badge--was">Было</span><img loading="lazy" src="${IMG}shop/product-before-m.webp" alt="Карточка товара"></div><figcaption><b>Карточка товара</b>Информации не&nbsp;хватало, чтобы решиться на&nbsp;покупку</figcaption></figure><figure><div class="frame"><span class="badge badge--now">Стало</span><img loading="lazy" src="${IMG}shop/order-after.webp" alt="Заявка оформлена"></div><figcaption><b>Заявка оформлена</b></figcaption></figure></div><h3>Как я&nbsp;это защитила</h3>
+<p>Первые попытки менять флоу упирались в&nbsp;ответ, что&nbsp;это вкусовщина и&nbsp;смысла в&nbsp;изменениях не&nbsp;видно. Аргументы от&nbsp;исследования конкурентов не&nbsp;работали.</p>
+<p>Сработало другое: я&nbsp;принесла поведение пользователей. Не «я&nbsp;считаю, что&nbsp;корзина лишняя», а «вот записи сессий, вот цифры, люди не&nbsp;добавляют товар и&nbsp;уходят». После этого логику корзины изменили и&nbsp;шаги оформления упростили.</p>
+<div class="md__q">Когда решение принимает человек, не&nbsp;погружённый в UX, спор о&nbsp;правильности проигрывает. Выигрывает только то, что&nbsp;видно на&nbsp;экране&nbsp;— реальное поведение реальных людей.</div>
+
+<h3>Что было тяжело</h3>
+<p>Часть решений не&nbsp;проходила. На вторую версию я&nbsp;предлагала провести тестирование&nbsp;— согласования не&nbsp;получила, аргумент был, что&nbsp;необходимости нет. Я задокументировала риски и&nbsp;продолжила работу с&nbsp;тем, что&nbsp;есть.</p>
+<p>Не всё удаётся продавить, и&nbsp;я&nbsp;научилась отделять «здесь я&nbsp;должна принести больше доказательств» от «здесь решение принято, моя задача&nbsp;— зафиксировать риск и&nbsp;двигаться дальше».</p>`
+},
+{
+  id:'mobile', n:'02', name:'Reforce Mobile&nbsp;— личный кабинет', st:'dev', stLabel:'в&nbsp;разработке',
+  meta:'B2B, B2C · mobile · май&nbsp;— июль 2026',
+  cover:IMG+'mobile/home-new.webp', device:'phone',
+  short:'Новый дизайн приложения целиком. Иерархия под&nbsp;стрессовые сценарии: постановка на&nbsp;охрану с&nbsp;тремя уровнями защиты от&nbsp;случайного нажатия, тревожные баннеры, быстрый вызов ГБР.',
+  tags:['B2B','B2C','Mobile','Редизайн'],
+  facts:[['Роль','Полный цикл&nbsp;— новый дизайн приложения целиком'],
+         ['Команда','Бэкенд, фронтенд, PM'],
+         ['Сроки','Май&nbsp;— июль 2026'],
+         ['Статус','Дизайн завершён, в&nbsp;разработке']],
+  task:'Перестроить приложение так, чтобы им можно было пользоваться в&nbsp;момент тревоги&nbsp;— когда счёт идёт на&nbsp;секунды.',
+  body:`
+<h3>Проблема первой версии</h3>
+<p>Приложение проектировалось как&nbsp;обычный личный кабинет: разделы, навигация, всё по&nbsp;местам. Проблема в&nbsp;том, что&nbsp;этим кабинетом пользуются не&nbsp;только чтобы оплатить счёт, но&nbsp;и&nbsp;когда в&nbsp;доме сработал датчик.</p>
+<ul>
+  <li>Перегруженный главный экран без&nbsp;иерархии</li>
+  <li>Кнопка постановки и&nbsp;снятия с&nbsp;охраны не&nbsp;на&nbsp;первом плане</li>
+  <li>ГБР, камеры, события и&nbsp;устройства спрятаны в&nbsp;навигации&nbsp;— лишние тапы, когда счёт на&nbsp;секунды</li>
+  <li>Нет визуального различия между рутиной (оплата) и&nbsp;экстренным действием (тревога)</li>
+</ul>
+<div class="ba ba--m"><figure><div class="frame"><span class="badge badge--was">Было</span><img loading="lazy" src="${IMG}mobile/before-home-1.webp" alt="Главный экран — было"></div><figcaption><b>Главный экран — было</b>Блоки одного веса, статус объекта теряется, охрана и&nbsp;вызов ГБР&nbsp;— в&nbsp;глубине навигации</figcaption></figure><figure><div class="frame"><span class="badge badge--now">Стало</span><img loading="lazy" src="${IMG}mobile/home-new.webp" alt="Главный экран — стало"></div><figcaption><b>Главный экран — стало</b>Статус «На&nbsp;охране» как&nbsp;визуальный якорь, снять и&nbsp;поставить сразу под&nbsp;ним, вызов ГБР&nbsp;— красной карточкой</figcaption></figure></div>
+
+<h3>Принцип редизайна</h3>
+<div class="md__q">Пользователь должен понять статус объекта раньше, чем осознает, что&nbsp;читает.</div>
+<p>Hero-карточка со&nbsp;статусом «На охране» стала визуальным якорем всего экрана. Не блок среди блоков, а&nbsp;первое, что&nbsp;видит глаз.</p>
+
+<h3>Решение, которым горжусь</h3>
+<p>Постановка и&nbsp;снятие с&nbsp;охраны&nbsp;— действие с&nbsp;последствиями. Здесь два требования, которые противоречат друг другу: случайное нажатие недопустимо, но&nbsp;и&nbsp;искать кнопку в&nbsp;стрессе тоже нельзя.</p>
+<p>Развела это по&nbsp;шагам:</p>
+<div class="md__flow">кнопка видна в hero
+   → тап открывает шторку
+      → выбор области: весь объект или разделы
+         → ввод PIN
+            → подтверждение</div>
+<p>Кнопка на&nbsp;виду, но&nbsp;между намерением и&nbsp;действием три барьера. Быстро для&nbsp;того, кто действительно хочет, и&nbsp;невозможно нажать случайно.</p>
+<div class="ba ba--m"><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/sections-new.webp" alt="Шаг 1 — выбор области"></div><figcaption><b>Шаг 1 — выбор области</b>Разделы объекта с&nbsp;состоянием датчиков: видно, что&nbsp;именно ставится под&nbsp;охрану</figcaption></figure><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/arm-pin-new.webp" alt="Шаг 2 — подтверждение PIN"></div><figcaption><b>Шаг 2 — подтверждение PIN</b>Весь объект или отдельные разделы, затем код. Между намерением и&nbsp;действием три барьера</figcaption></figure></div>
+
+<h3>Остальные блоки</h3>
+<p><b>Главная.</b> Устройства, камера и&nbsp;быстрые действия собраны в&nbsp;одну прокрутку без&nbsp;переходов. Долг по&nbsp;оплате выведен прямо на&nbsp;карточку быстрых действий&nbsp;— сумма видна без&nbsp;захода в&nbsp;платежи.</p>
+<p><b>Дополнительные услуги.</b> Горизонтальный карусель встроен в&nbsp;главный экран между камерой и&nbsp;устройствами. Каждая карточка&nbsp;— самостоятельный оффер с&nbsp;ценой и&nbsp;бейджем. Видеонаблюдение интегрировано прямо в&nbsp;карточку объекта: трансляции смотрят здесь, без&nbsp;переключения в&nbsp;отдельное приложение.</p>
+<p><b>Устройства и&nbsp;события.</b> Сетка с&nbsp;фильтрами по&nbsp;категориям: движение, двери и&nbsp;окна, климат, питание. Если датчик сработал&nbsp;— красный баннер «Требует внимания» всплывает над&nbsp;сеткой автоматически, с&nbsp;раскрывающимся списком проблем. Лента событий: последние три записи с&nbsp;цветовой кодировкой&nbsp;— оранжевый для&nbsp;неисправности, зелёный для&nbsp;восстановления, серый для&nbsp;системных.</p>
+<h3>Экстренное действие против рутинного</h3><p>Оплатить счёт и&nbsp;вызвать группу реагирования&nbsp;— действия разного веса, но&nbsp;в&nbsp;первой версии они выглядели одинаково. Развела их&nbsp;и&nbsp;цветом, и&nbsp;механикой: вызов ГБР&nbsp;— единственная красная карточка на&nbsp;экране, и&nbsp;единственное действие с&nbsp;обратным отсчётом.</p><p>Пять секунд на&nbsp;подтверждение решают сразу две задачи: защищают от&nbsp;случайного нажатия и&nbsp;дают отменить вызов, если тревога оказалась ложной. Экипаж выезжает по&nbsp;реальному адресу, и&nbsp;цена ошибки здесь не&nbsp;в&nbsp;интерфейсе, а&nbsp;на&nbsp;дороге.</p><div class="ba ba--m"><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/gbr-new.webp" alt="Вызов ГБР"></div><figcaption><b>Вызов ГБР</b>Адрес объекта, обратный отсчёт 5&nbsp;секунд, отмена рядом с&nbsp;подтверждением</figcaption></figure><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/theme-new.webp" alt="Темы оформления"></div><figcaption><b>Темы оформления</b>Три темы и&nbsp;выбор светлого или тёмного режима: приложением пользуются и&nbsp;днём, и&nbsp;ночью</figcaption></figure></div><h3>Вход и&nbsp;настройки</h3><p>Авторизация по&nbsp;номеру телефона без&nbsp;паролей: код из&nbsp;СМС, повторная отправка с&nbsp;таймером. В&nbsp;настройках&nbsp;— код доступа и&nbsp;Face&nbsp;ID, потому что&nbsp;приложение управляет охраной реального объекта.</p><div class="ba ba--m"><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/auth-phone.webp" alt="Вход по&nbsp;номеру"></div><figcaption><b>Вход по&nbsp;номеру</b></figcaption></figure><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/auth-code.webp" alt="Подтверждение кодом"></div><figcaption><b>Подтверждение кодом</b></figcaption></figure><figure><div class="frame"><img loading="lazy" src="${IMG}mobile/settings-new.webp" alt="Настройки"></div><figcaption><b>Настройки</b>Код доступа и&nbsp;Face&nbsp;ID вынесены отдельным блоком</figcaption></figure></div>`
+},
+{
+  id:'response', n:'03', name:'Response Service', st:'ok', stLabel:'в&nbsp;проде',
+  meta:'B2B · legacy · MVP · платформа диспетчеризации',
+  cover:IMG+'response/glavnaya-stranica.webp', device:'web',
+  short:'Полная замена legacy-платформы для&nbsp;группы быстрого реагирования: новый бэкенд и&nbsp;новый интерфейс. Полевое исследование на&nbsp;рабочих местах операторов, тёмная тема под&nbsp;ночные смены, внедрение дизайн-системы.',
+  tags:['B2B','Legacy','Дизайн-система','RBAC','Исследования'],
+  facts:[['Роль','Исследование, информационная архитектура, интерфейс, дизайн-система'],
+         ['Пользователи','Операторы группы быстрого реагирования'],
+         ['Исследование','10&nbsp;операторов · контекстное наблюдение'],
+         ['Сроки','2024–2025']],
+  task:'Заменить устаревшую систему новой&nbsp;— под&nbsp;людей, которые работают ночью и&nbsp;принимают решения за&nbsp;секунды.',
+  body:`
+<h3>Что это был за&nbsp;проект</h3>
+<p>Первая версия системы была создана давно и&nbsp;упёрлась в&nbsp;технические ограничения. Решили не&nbsp;латать, а&nbsp;переписать целиком&nbsp;— и&nbsp;бэкенд, и&nbsp;интерфейс. Моя задача была спроектировать новый интерфейс в&nbsp;рамках MVP: не&nbsp;всё сразу, а&nbsp;то, без&nbsp;чего оператор не&nbsp;может работать.</p>
+<p>Формально это редизайн&nbsp;— но&nbsp;по&nbsp;сути продукт собирали заново, отталкиваясь от&nbsp;того, как&nbsp;операторы работают на&nbsp;самом деле, а&nbsp;не&nbsp;от&nbsp;того, что&nbsp;было в&nbsp;старой версии.</p>
+
+<h3>Как собирала контекст</h3>
+<p>Не звала операторов на&nbsp;интервью&nbsp;— <b>приехала к&nbsp;ним на&nbsp;рабочее место</b> и&nbsp;смотрела, как&nbsp;они&nbsp;работают в&nbsp;реальных условиях.</p>
+<p>Это дало то, чего не&nbsp;даёт разговор в&nbsp;переговорке. Операторы работают преимущественно ночью. Инцидент случается внезапно. Между сигналом и&nbsp;решением&nbsp;— секунды. Человек не&nbsp;читает интерфейс, он&nbsp;выхватывает из&nbsp;него куски.</p>
+<p>Отсюда сразу следовали и&nbsp;тёмная тема по&nbsp;умолчанию&nbsp;— светлая осталась переключателем для&nbsp;дневных ролей вроде диспетчеров и&nbsp;руководителей&nbsp;— и&nbsp;приоритеты в&nbsp;иерархии: не «что&nbsp;логично разместить сверху», а «что&nbsp;глаз должен поймать первым в&nbsp;четыре часа утра».</p>
+<p>Всего собрала обратную связь от 10&nbsp;операторов.</p>
+
+<h3>Что было не&nbsp;так</h3>
+<ul>
+  <li>Статусы карточек спрятаны не&nbsp;там, где их&nbsp;ищет глаз</li>
+  <li>Список экипажей без&nbsp;логики группировки</li>
+  <li>Разнобой кнопок перегружал интерфейс</li>
+  <li>Оператор тратил время на&nbsp;поиск информации&nbsp;— в&nbsp;момент активного инцидента это критично</li>
+</ul>
+<div class="shots"><figure class="shot"><img loading="lazy" src="${IMG}response/glavnaya-stranica.webp" alt="Канбан"><figcaption>Канбан: статусы вверху карточек, единый стиль кнопок</figcaption></figure></div>
+
+<h3>Что изменила</h3>
+<p><b>Канбан.</b> Статусы подняты вверх карточек&nbsp;— под&nbsp;быстрое сканирование. Номер группы и&nbsp;время выезда усилены акцентом. Время в&nbsp;пути добавлено прямо к&nbsp;номеру группы, чтобы убрать лишние клики. Список экипажей перегруппирован по&nbsp;смыслу.</p>
+<p>Кнопки привели к&nbsp;единому стилю и <b>намеренно сделали менее яркими</b>&nbsp;— основное действие оператора это заполнение отчёта, и&nbsp;всё остальное не&nbsp;должно с&nbsp;ним конкурировать за&nbsp;внимание.</p>
+<p><b>История выездов.</b> Фильтры упрощены, лишние параметры убраны, быстрые фильтры по&nbsp;статусам вынесены в&nbsp;дропдаун. Из таблицы убрано всё, что&nbsp;не&nbsp;влияет на&nbsp;задачи оператора.</p>
+<p><b>Отчётность.</b> Старое модальное окно было таким большим, что&nbsp;требовало прокрутки, а&nbsp;чтобы посмотреть готовый отчёт, приходилось возвращаться на&nbsp;канбан и&nbsp;заново искать кнопку. Заменила компактной боковой панелью с&nbsp;правильной группировкой полей&nbsp;— оператор заполняет отчёт, не&nbsp;теряя из&nbsp;виду доску.</p>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}response/zapolnenie-otcheta.webp" alt="Отчёт"><figcaption>Отчёт: боковая панель вместо модального окна</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}response/filtr.webp" alt="Фильтры"><figcaption>История выездов: упрощённые фильтры</figcaption></figure>
+</div>
+<p><b>Дизайн-система.</b> Внедрена в&nbsp;процессе&nbsp;— ускорила разработку и&nbsp;убрала разнобой.</p>
+<p><b>Роли и&nbsp;доступы.</b> В системе работают не&nbsp;только операторы: часть действий требует подтверждения диспетчером. Спроектировала разделение прав между ролями так, чтобы каждый видел своё и&nbsp;подтверждение не&nbsp;терялось в&nbsp;общем потоке.</p>
+<h3>Маршрут: что&nbsp;было между сигналом и&nbsp;объектом</h3><p>Отчёта «выехали и&nbsp;приехали» мало: диспетчеру и&nbsp;партнёру нужно понимать, где экипаж был на&nbsp;самом деле. Маршрут по&nbsp;контрольным точкам показан на&nbsp;карте, рядом&nbsp;— время начала и&nbsp;окончания по&nbsp;каждой точке.</p><p>Карта и&nbsp;таблица живут в&nbsp;одном модальном окне с&nbsp;вкладками «Детали выезда&nbsp;— Маршрут&nbsp;— Отчёт», чтобы разбор одной миссии не&nbsp;разваливался на&nbsp;три экрана.</p><div class="ba ba--d"><figure><div class="frame"><img loading="lazy" src="${IMG}response/missions-route.webp" alt="История миссий и&nbsp;маршрут"></div><figcaption><b>История миссий и&nbsp;маршрут</b>Таблица выездов с&nbsp;фильтрами, поверх&nbsp;— карта маршрута по&nbsp;контрольным точкам и&nbsp;тайминг по&nbsp;каждой</figcaption></figure></div><h3>Пересменка</h3><p>Смена сдаётся не&nbsp;на&nbsp;словах. Отчёт фиксирует обе смены поимённо, превышение планового времени подсвечивается отдельно, а&nbsp;состояние команды, спецсредств и&nbsp;автомобиля подтверждается фотографиями.</p><p>Диспетчер либо подтверждает пересменку, либо отправляет на&nbsp;доработку&nbsp;— и&nbsp;это тот&nbsp;же принцип, что&nbsp;в&nbsp;остальных продуктах: решение остаётся за&nbsp;человеком, система только собирает данные и&nbsp;показывает расхождения.</p><div class="ba ba--d"><figure><div class="frame"><img loading="lazy" src="${IMG}response/shift-report.webp" alt="Отчёт о&nbsp;пересменке"></div><figcaption><b>Отчёт о&nbsp;пересменке</b>Сдающая и&nbsp;принимающая смены, фотоподтверждение по&nbsp;трём категориям, превышение времени вынесено акцентом</figcaption></figure></div><h3>Сводка по&nbsp;группам</h3><p>Отдельный слой для&nbsp;тех, кто&nbsp;смотрит не&nbsp;на&nbsp;один выезд, а&nbsp;на&nbsp;всю сеть партнёрских ЧОП. Таймлайн на&nbsp;сутки: по&nbsp;каждой группе видно, выполнена&nbsp;ли пересменка, открыта&nbsp;ли новая смена и&nbsp;укомплектован&nbsp;ли состав.</p><p>Цвет здесь несёт смысл, а&nbsp;не&nbsp;оформление: зелёный&nbsp;— норма, жёлтый&nbsp;— недовыставление состава, красный&nbsp;— пересменка не&nbsp;произведена. Проблемные группы находятся взглядом, без&nbsp;чтения.</p><div class="ba ba--d"><figure><div class="frame"><img loading="lazy" src="${IMG}response/groups-summary.webp" alt="Сводка по&nbsp;группам"></div><figcaption><b>Сводка по&nbsp;группам</b>Таймлайн на&nbsp;сутки по&nbsp;всем группам партнёра, статус состава и&nbsp;тайминг подтверждения диспетчером</figcaption></figure></div><h3>Управление миссиями</h3><p>Не&nbsp;все выезды&nbsp;— тревоги. Есть регламентные: плановые объезды объектов, проверки, обходы по&nbsp;расписанию. Под&nbsp;них сделан отдельный календарь с&nbsp;повторяющимися миссиями.</p><p>Правило повторения&nbsp;— место, где легко утонуть в&nbsp;настройках. Собрала его&nbsp;пошагово и&nbsp;добавила строку «Что&nbsp;получилось: повторять каждый понедельник»&nbsp;— человек видит результат словами раньше, чем&nbsp;нажмёт «создать».</p><div class="ba ba--d"><figure><div class="frame"><img loading="lazy" src="${IMG}response/missions-calendar.webp" alt="Календарь миссий и&nbsp;правило повторения"></div><figcaption><b>Календарь миссий и&nbsp;правило повторения</b>Создание регламентной миссии: тип, группа, контрольная точка, фотоблок, задачи. Правило повторения проговаривается обычной фразой</figcaption></figure></div>
+
+<h3>Как защищала решения</h3>
+<p>Каждое изменение показывала через прототип: старый экран рядом с&nbsp;новым.</p>
+<p>Аргумент никогда не&nbsp;звучал как «мне так&nbsp;нравится». Он звучал как <b>«оператор в&nbsp;стрессе сделает три действия вместо семи»</b>. Где требовалось&nbsp;— переводила на&nbsp;язык бизнеса: быстрее реакция&nbsp;— меньше ошибок&nbsp;— меньше рисков для&nbsp;компании.</p>
+
+<h3>Результат</h3>
+<p>Положительная обратная связь от&nbsp;операторов и&nbsp;заказчиков. Продукт стал ключевым внутри компании.</p>`
+},
+{
+  id:'securige', n:'04', name:'Securige Vision', st:'ok', stLabel:'в&nbsp;проде',
+  meta:'B2B, B2C · AI · legacy',
+  cover:IMG+'securige/oblast-detekcii.webp', device:'web',
+  short:'Платформа видеонаблюдения с AI: система находит угрозы, оператор подтверждает и&nbsp;решает, вызывать ли&nbsp;группу реагирования. Полностью переработала интерфейс legacy-платформы&nbsp;— пять разделов, включая ролевую модель и&nbsp;настройку зон детекции.',
+  tags:['B2B','B2C','AI','Human-in-the-loop','RBAC','Legacy'],
+  facts:[['Роль','Редизайн полного цикла: исследование, архитектура, интерфейс, дизайн-ревью'],
+         ['Пользователи','Операторы безопасности и&nbsp;администраторы систем'],
+         ['Объём','5&nbsp;разделов переработано'],
+         ['Статус','В проде']],
+  task:'Переработать интерфейс платформы видеонаблюдения, где угрозы находит AI, а&nbsp;решение о&nbsp;вызове группы реагирования принимает человек.',
+  body:`
+<h3>Что за&nbsp;продукт</h3>
+<p>Система анализирует видеопоток и&nbsp;сама выявляет потенциальные угрозы. Оператор получает тревогу, подтверждает её&nbsp;и&nbsp;решает, вызывать ли&nbsp;группу быстрого реагирования. Финальное решение намеренно оставлено за&nbsp;человеком.</p>
+<p>Пять разделов: Тревоги, Объекты, Камеры, Пользователи, Сервер. Платформа существовала до&nbsp;меня&nbsp;— я&nbsp;переработала интерфейс целиком.</p>
+<p>Изначально продукт делался для&nbsp;бизнеса, но&nbsp;по&nbsp;ходу развития аудитория расширилась и&nbsp;на&nbsp;частных пользователей. Это добавило требование, которого в&nbsp;исходной версии не&nbsp;было: один и&nbsp;тот же&nbsp;интерфейс должен быть понятен и&nbsp;обученному оператору охранного предприятия, и&nbsp;человеку, который смотрит камеры у&nbsp;себя дома.</p>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}securige/tablica-obektov22.webp" alt="Объекты"><figcaption>Объекты: таблица под&nbsp;быстрое сканирование</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}securige/tablica-kamer.webp" alt="Камеры"><figcaption>Камеры: превью и&nbsp;состояние</figcaption></figure>
+</div>
+
+<h3>С чего начала</h3>
+<p>Получила задачу&nbsp;— и&nbsp;не&nbsp;открыла Figma. Сначала разобрала существующую версию, другие продукты компании и&nbsp;конкурентов в&nbsp;нише: что&nbsp;уже&nbsp;работает, где болит, что&nbsp;переносить, а&nbsp;что&nbsp;переделывать.</p>
+<p>Потом пошла к&nbsp;операторам. Смотрела, как&nbsp;они&nbsp;работают, задавала вопросы.</p>
+<p>Главное, что&nbsp;вынесла: <b>скорость реакции критична</b>. Оператор не&nbsp;должен искать кнопку или переключаться между разделами. Всё важное&nbsp;— перед глазами сразу. Этот принцип стал сквозным для&nbsp;всех пяти разделов.</p>
+
+<h3>Спор, который решило тестирование</h3>
+<p>Права доступа в&nbsp;этой системе устроены сложно: у&nbsp;администратора есть объекты, внутри объектов&nbsp;— камеры, и&nbsp;права на&nbsp;каждую камеру могут отличаться. Настраивать это нужно не&nbsp;одному человеку, а&nbsp;десяткам.</p>
+<p><b>Вариант, на&nbsp;котором настаивали коллеги.</b> Одна большая таблица чекбоксов: строки&nbsp;— объекты и&nbsp;камеры, столбцы&nbsp;— права. Буквально сотни чекбоксов на&nbsp;экране. Главный аргумент: так&nbsp;сделано у&nbsp;всех конкурентов без&nbsp;исключения.</p>
+<p><b>Вариант, который предлагала я.</b> Пошаговый выбор вместо матрицы:</p>
+<div class="md__flow">доступ к&nbsp;объекту или камере?
+   → к&nbsp;камере
+      → список камер, выбрать нужные
+         → права: 5&nbsp;чекбоксов
+            → готово</div>
+<p>Вместо сотен элементов на&nbsp;экране&nbsp;— пять за&nbsp;раз, и&nbsp;только те, что&nbsp;относятся к&nbsp;текущему шагу.</p>
+<p><b>Почему «у&nbsp;конкурентов так»&nbsp;— не&nbsp;аргумент.</b> Я разобрала решения конкурентов и&nbsp;увидела, что&nbsp;матрица чекбоксов там не&nbsp;результат проектирования, а&nbsp;следствие того, что&nbsp;интерфейс собирали от&nbsp;структуры данных, а&nbsp;не&nbsp;от&nbsp;задачи пользователя. Повторять чужое решение только потому, что&nbsp;оно распространённое, значит наследовать и&nbsp;чужие ошибки.</p>
+<p>Мне ответили, что&nbsp;я&nbsp;изобретаю велосипед и&nbsp;что&nbsp;сильно отличаться от&nbsp;конкурентов рискованно. Спор словами зашёл в&nbsp;тупик.</p>
+<p><b>Что я&nbsp;сделала.</b> Собрала оба прототипа полностью&nbsp;— и&nbsp;свой, и&nbsp;тот, который отстаивали коллеги. Провела юзабилити-тестирование на&nbsp;людях, которые будут этим реально пользоваться.</p>
+<table>
+  <tr><th></th><th>Таблица чекбоксов</th><th>Пошаговый выбор</th></tr>
+  <tr><td><b>Участники</b></td><td>не&nbsp;смогли справиться, отказались доводить тест до&nbsp;конца</td><td>настроили 5&nbsp;пользователей за&nbsp;пару минут</td></tr>
+  <tr><td><b>Реакция</b></td><td>отторжение, нежелание работать с&nbsp;интерфейсом</td><td>справились сразу, без&nbsp;объяснений</td></tr>
+</table>
+<p>Отказ участников завершать сценарий&nbsp;— сам по&nbsp;себе результат. Если человек бросает задачу на&nbsp;тесте, где ему никто не&nbsp;мешает и&nbsp;никто не&nbsp;торопит, в&nbsp;реальной работе он&nbsp;найдёт способ её&nbsp;обойти.</p>
+<div class="md__q">Распространённость решения не&nbsp;делает его&nbsp;хорошим&nbsp;— часто это просто означает, что&nbsp;его&nbsp;никто не&nbsp;пересматривал. И когда спор упирается в&nbsp;мнения, самый короткий путь не&nbsp;переспорить, а&nbsp;собрать оба варианта и&nbsp;дать пользователям ответить за&nbsp;тебя.</div>
+<div class="shots"><figure class="shot"><img loading="lazy" src="${IMG}securige/redaktirovanie-plzovatelya.webp" alt="Права пользователя"><figcaption>Настройка прав: пошаговый выбор вместо матрицы чекбоксов</figcaption></figure></div>
+<p>Это была самая затратная задача за&nbsp;всё время работы&nbsp;— и&nbsp;та, после которой вопрос о&nbsp;том, нужен ли&nbsp;команде дизайнер, больше не&nbsp;поднимался.</p>
+
+<h3>Как устроена работа с AI в&nbsp;интерфейсе</h3>
+<p><b>Тревоги.</b> Система анализирует видеопоток и&nbsp;сама находит подозрительные события. Когда срабатывает тревога, на&nbsp;экран автоматически выводится видео с&nbsp;места инцидента&nbsp;— оператору не&nbsp;нужно ничего искать и&nbsp;никуда переходить, событие приходит к&nbsp;нему само.</p>
+<p>Дальше&nbsp;— два решения подряд, и&nbsp;оба за&nbsp;человеком:</p>
+<div class="md__flow">AI нашёл событие
+   → автоматически показывает видео оператору
+      → оператор подтверждает или отклоняет тревогу
+         → если подтвердил&nbsp;— решает, вызывать ли&nbsp;ГБР</div>
+<p><b>Ключевое решение: у&nbsp;оператора есть кнопка «отклонить».</b> Система не&nbsp;диктует, а&nbsp;предлагает. AI берёт на&nbsp;себя то, что&nbsp;человек физически не&nbsp;может&nbsp;— непрерывный просмотр всех камер одновременно. Человек берёт на&nbsp;себя то, что&nbsp;не&nbsp;может модель&nbsp;— оценку контекста и&nbsp;ответственность за&nbsp;вызов реального экипажа.</p>
+<p><b>Зоны детекции.</b> В разделе «Камеры» администратор размечает на&nbsp;превью области, за&nbsp;которыми система следит. Это точка, где человек управляет вниманием модели: без&nbsp;разметки алгоритм реагировал бы&nbsp;на&nbsp;всё подряд, включая проезжающие машины и&nbsp;деревья, и&nbsp;оператор быстро перестал бы&nbsp;доверять алертам. Настройка зон&nbsp;— это, по&nbsp;сути, интерфейс борьбы с&nbsp;ложными срабатываниями.</p>
+<div class="shots"><figure class="shot"><img loading="lazy" src="${IMG}securige/oblast-detekcii.webp" alt="Область детекции"><figcaption>Разметка зон детекции: человек управляет вниманием модели</figcaption></figure></div>
+
+<h3>Сложность, которой не&nbsp;место в&nbsp;продукте</h3>
+<p>Раздел «Сервер» был устроен под&nbsp;управление несколькими серверами&nbsp;— с&nbsp;переходами по&nbsp;многочисленным модальным окнам. Логика понятная: масштабируемость, вдруг серверов будет много.</p>
+<p>Тестирование показало: на&nbsp;практике используется ровно один. Всегда.</p>
+<p>Я переработала раздел под&nbsp;эту реальность&nbsp;— убрала лишние уровни, свела всё в&nbsp;единый дашборд. Проектировать про&nbsp;запас под&nbsp;сценарий, которого нет, значит платить сложностью интерфейса за&nbsp;воображаемое будущее.</p>
+<div class="shots"><figure class="shot"><img loading="lazy" src="${IMG}securige/server.webp" alt="Сервер"><figcaption>Сервер: один дашборд вместо цепочки модальных окон</figcaption></figure></div>`
+},
+{
+  id:'prm', n:'05', name:'PRM&nbsp;— партнёрская платформа', st:'idle', stLabel:'на&nbsp;поддержке',
+  meta:'B2B · legacy · 13&nbsp;разделов',
+  cover:IMG+'prm/moi-vyezdy.webp', device:'web',
+  short:'Портал для&nbsp;дилеров и&nbsp;монтажных организаций: дашборд со&nbsp;статистикой выездов, финансовые расчёты, тарифы, справочники. Переработала 13&nbsp;разделов legacy-системы, собранной разработчиками без&nbsp;дизайнера.',
+  tags:['B2B','Legacy','Дашборды','Финансы','RBAC'],
+  facts:[['Роль','Полный цикл + выстраивание дизайн-процесса в&nbsp;команде'],
+         ['Команда','Бэкенд, фронтенд, PM'],
+         ['Объём','13&nbsp;разделов&nbsp;— все переработаны'],
+         ['Сроки','Проект с 2022 · веду дизайн с 2023']],
+  task:'Переделать портал, который два года собирали разработчики без&nbsp;дизайнеров, и&nbsp;одновременно завести в&nbsp;компании дизайн-практику.',
+  body:`
+<h3>Что за&nbsp;продукт</h3>
+<p>Платформа управления отношениями с&nbsp;партнёрами: дилерами, монтажными организациями и&nbsp;партнёрскими точками. Партнёр приходит в Reforce со&nbsp;своими ресурсами&nbsp;— группой реагирования или монтажной бригадой&nbsp;— и&nbsp;получает поток работы. Система закрывает весь цикл: регистрацию, верификацию, документы, расчёты и&nbsp;статистику эффективности.</p>
+<p>В ней одновременно работают три роли: владельцы фирм, операторы, менеджеры.</p>
+<table>
+  <tr><th>Блок</th><th>Что решает</th></tr>
+  <tr><td><b>Дашборд партнёра</b></td><td>Статус, тип, контактные лица · финансовая сводка · активность по&nbsp;объектам · статистика по&nbsp;выездам ГБР: количество, статус обработки, среднее время реагирования</td></tr>
+  <tr><td><b>Объекты</b></td><td>Список объектов партнёра, детали, смена договора, настройка услуг</td></tr>
+  <tr><td><b>Мониторинг ГБР</b></td><td>Таблица выездов, отчёты, фотоотчёты с&nbsp;объектов</td></tr>
+  <tr><td><b>Финансы</b></td><td>Начисления, оплаты, задолженности, акты, взаиморасчёты</td></tr>
+  <tr><td><b>Тарифы и&nbsp;справочники</b></td><td>Тарифные планы, справочники услуг, зон, типов охраны, карточки договоров</td></tr>
+  <tr><td><b>Персоны и&nbsp;контрагенты</b></td><td>Регистрация, назначение прав и&nbsp;ролей</td></tr>
+</table>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/dashbord1.webp" alt="Дашборд"><figcaption>Дашборд: сводка по&nbsp;выездам и&nbsp;среднее время реагирования</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/moi-vyezdy.webp" alt="Выезды"><figcaption>Мониторинг выездов ГБР</figcaption></figure>
+</div>
+<p>Отдельная сложность&nbsp;— <b>финансовый блок</b>. Взаиморасчёты между платформой и&nbsp;партнёром, акты, задолженности: данные, где ошибка в&nbsp;интерфейсе стоит денег, а&nbsp;таблицы не&nbsp;помещаются на&nbsp;экран.</p>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/tablica-vzaimoraschety.webp" alt="Взаиморасчёты"><figcaption>Взаиморасчёты: плотная таблица под&nbsp;реальные объёмы</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/tablica-akt.webp" alt="Акты"><figcaption>Акты и&nbsp;начисления</figcaption></figure>
+</div>
+
+<h3>Что я&nbsp;застала</h3>
+<p>Продукт существовал с 2022&nbsp;года. Дизайн в&nbsp;нём делали разработчики&nbsp;— без&nbsp;дизайнера, без&nbsp;флоу, без&nbsp;системы. Интерфейс рос по&nbsp;мере того, как&nbsp;добавлялись функции.</p>
+<p>Отдельная проблема: <b>бизнес-процесс нигде не&nbsp;был описан.</b> Не было документа, объясняющего, как&nbsp;система работает и&nbsp;почему именно так.</p>
+
+<h3>Самая тяжёлая часть работы</h3>
+<p>Я восстанавливала логику продукта из&nbsp;встреч. Собирала людей, задавала вопросы, по&nbsp;кускам складывала картину: кто что&nbsp;делает, в&nbsp;каком порядке, что&nbsp;от&nbsp;чего зависит, почему здесь так, а&nbsp;не&nbsp;иначе. Часть ответов противоречила друг другу, и&nbsp;это тоже приходилось разбирать.</p>
+<p>Только после того, как&nbsp;процесс становился понятным, я&nbsp;могла класть на&nbsp;него новый интерфейс&nbsp;— не&nbsp;ломая то, что&nbsp;работает.</p>
+<p>Это было сложнее всего и&nbsp;оказалось самым полезным навыком, который я&nbsp;приобрела. Позже я&nbsp;получила квалификацию по&nbsp;бизнес- и&nbsp;системному анализу&nbsp;— во&nbsp;многом потому, что&nbsp;уже&nbsp;занималась этим на&nbsp;практике.</p>
+
+<h3>Что изменилось в&nbsp;процессе работы команды</h3>
+<p>Отдельно от&nbsp;самих экранов я&nbsp;поменяла то, как&nbsp;в&nbsp;компании делается дизайн:</p>
+<table>
+  <tr><th>Было</th><th>Стало</th></tr>
+  <tr><td>UI-кит, нарисованный от&nbsp;руки</td><td>Дизайн-система, единая для&nbsp;всех продуктов экосистемы</td></tr>
+  <tr><td>Интерфейс проектировался по&nbsp;ходу разработки</td><td>Появились user flow и&nbsp;информационная архитектура</td></tr>
+  <tr><td>Решения обсуждались после написания кода</td><td>Согласование до&nbsp;кода</td></tr>
+</table>
+<p>Побочный эффект оказался важнее ожидаемого: продукты экосистемы стали выглядеть как&nbsp;одна платформа, а&nbsp;не&nbsp;как&nbsp;набор разных систем.</p>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/spravochnik.webp" alt="Справочник"><figcaption>Справочники: тарифы, зоны, типы охраны</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}prm/fotootchet.webp" alt="Фотоотчёт"><figcaption>Фотоотчёт по&nbsp;выезду</figcaption></figure>
+</div>
+
+<h3>Результат</h3>
+<p>Все 13&nbsp;разделов переработаны. Продукт в&nbsp;проде, сейчас на&nbsp;поддержке&nbsp;— остались точечные доработки.</p>`
+},
+{
+  id:'admin', n:'06', name:'Админ-панель Reforce', st:'idle', stLabel:'на&nbsp;поддержке',
+  meta:'B2B · десктоп и&nbsp;мобильная версия',
+  cover:IMG+'admin/persony.webp', device:'web',
+  short:'Связующее звено между витриной магазина и&nbsp;внутренними процессами: валидация заявок, управление контрагентами, каталог товаров. Десктоп и&nbsp;мобильная версия&nbsp;— для&nbsp;менеджеров на&nbsp;выезде.',
+  tags:['B2B','Админ-панель','RBAC','Десктоп + мобильный'],
+  facts:[['Роль','Полный цикл дизайна'],
+         ['Пользователи','Администраторы и&nbsp;менеджеры Reforce'],
+         ['Объём','3&nbsp;раздела · 2&nbsp;версии интерфейса'],
+         ['Особенность','Мобильная версия&nbsp;— для&nbsp;работы на&nbsp;выезде']],
+  task:'Связать витрину магазина с&nbsp;внутренней инфраструктурой компании&nbsp;— и&nbsp;дать менеджерам инструмент, работающий не&nbsp;только за&nbsp;столом, но&nbsp;и&nbsp;в&nbsp;квартире клиента.',
+  body:`
+<h3>Что за&nbsp;продукт</h3>
+<p>Платформа автоматизирует внутренние процессы: управление контрагентами и&nbsp;персонами, обработку заявок, формирование товарного каталога.</p>
+<p>Главное в&nbsp;ней&nbsp;— она <b>связующее звено между онлайн-магазином и&nbsp;внутренней инфраструктурой</b>. Клиент оформляет заявку на&nbsp;витрине, она&nbsp;приходит сюда, менеджер её&nbsp;проверяет, при&nbsp;необходимости правит, назначает монтажную службу. Товары, которые видит покупатель в&nbsp;магазине, тоже заводятся отсюда. Без этого слоя магазин был бы&nbsp;витриной, не&nbsp;связанной с&nbsp;реальными процессами компании.</p>
+
+<h3>Три раздела</h3>
+<p><b>Персоны.</b> Управление пользователями и&nbsp;ролями: назначение контрагентов, настройка прав доступа к&nbsp;объектам и&nbsp;договорам, редактирование данных.</p>
+<p><b>Валидация заявок.</b> Клиент оформил охранный комплект → менеджер проверяет данные → вносит корректировки или отправляет на&nbsp;доработку → назначает монтажную службу. Один поток должен одинаково работать для&nbsp;физлица и&nbsp;для&nbsp;юрлица с&nbsp;договорами и&nbsp;согласованиями.</p>
+<p><b>Товары.</b> Менеджеры создают и&nbsp;редактируют карточки, заполняют характеристики и&nbsp;изображения, готовят позиции к&nbsp;публикации. Параметры отсюда напрямую формируют витрину магазина.</p>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}admin/persony.webp" alt="Персоны"><figcaption>Персоны: пользователи, роли, права доступа</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}admin/zayavka-zapolnena-klientom.webp" alt="Заявка"><figcaption>Валидация заявки, заполненной клиентом</figcaption></figure>
+</div>
+
+<h3>UX-задачи, которые решала</h3>
+<ul>
+  <li><b>Разгрузка интерфейса</b> для&nbsp;администраторов, работающих с&nbsp;большими объёмами данных&nbsp;— таблицы, карточки, справочники</li>
+  <li><b>Упрощение сложных сценариев</b> через пошаговые взаимодействия вместо форм на&nbsp;сто полей</li>
+  <li><b>Гибкая архитектура прав и&nbsp;ролей</b></li>
+  <li><b>Единый поток обработки</b> заявок от B2C и B2B клиентов</li>
+</ul>
+<div class="shots shots--2">
+  <figure class="shot"><img loading="lazy" src="${IMG}admin/kartochka-kontragenta.webp" alt="Контрагент"><figcaption>Карточка контрагента</figcaption></figure>
+  <figure class="shot"><img loading="lazy" src="${IMG}admin/sozdat-tovar.webp" alt="Товар"><figcaption>Создание товара: параметры формируют витрину магазина</figcaption></figure>
+</div>
+
+<h3>Неочевидная часть задачи</h3>
+<p>Админки почти всегда проектируют под&nbsp;стол: большой экран, обе руки, спокойная обстановка. Здесь это не&nbsp;работало&nbsp;— <b>менеджер часто оформляет заказ прямо на&nbsp;выезде, стоя у&nbsp;клиента дома</b>.</p>
+<p>Поэтому мобильная версия не&nbsp;урезанная копия десктопной, а&nbsp;отдельный сценарий: одна рука, маленький экран, клиент рядом ждёт, отвлекаться на&nbsp;поиск нужного поля нельзя.</p>
+
+<h3>Результат</h3>
+<p>Обе версии в&nbsp;проде, продукт на&nbsp;поддержке.</p>`
+}
+];
+
+const SKILLS_UNUSED = [
+ ['Специализация','Сложные B2B-системы · Enterprise UX · Операционные платформы · Ролевые модели и&nbsp;права доступа (RBAC) · Интерфейсы для&nbsp;плотных данных · Модернизация legacy-систем · Проектирование AI-продуктов · Human-in-the-loop · B2C-продукты · E-commerce · Мобильные приложения'],
+ ['Исследования','UX-исследования · Глубинные интервью · Контекстное наблюдение · Юзабилити-тестирование · Продуктовые гипотезы · Конкурентный анализ · Анализ поведения пользователей (Яндекс Метрика, Вебвизор)'],
+ ['Проектирование','User flow · Screen flow · Информационная архитектура · CJM · Wireframes · Интерактивные прототипы · Адаптивный дизайн · Дизайн-системы · Компонентный подход'],
+ ['Требования','Сбор и&nbsp;формализация требований · Написание ТЗ · Спецификации для&nbsp;разработчиков · Бизнес- и&nbsp;системный анализ · Реверс-инжиниринг бизнес-процессов'],
+ ['Процесс','Полный цикл продуктового дизайна · Передача в&nbsp;разработку · HTML-прототипы · Дизайн-ревью · Работа с&nbsp;заказчиками и&nbsp;стейкхолдерами · Защита дизайн-решений'],
+ ['Инструменты','Figma · FigJam · Miro · Figma Make · Photoshop · Illustrator · Claude · ChatGPT · Codex · Leonardo AI · Recraft']
+];
+
+/* ── render ── */
+function render(){
+applyStatic();
+document.getElementById('reel').innerHTML = P.map(p=>`
+  <div class="thumb" data-id="${p.id}" title="${p.name.replace(/&nbsp;/g,' ')}"><img loading="lazy" src="${p.cover}" alt="${p.name}"></div>`).join('');
+
+document.getElementById('work-list').innerHTML = P.map(o=>{const p=tr(o);return `
+  <article class="card" data-id="${p.id}" tabindex="0" role="button" aria-label="Кейс: ${p.name}">
+    <div class="card__l">
+      <div class="card__top"><span class="card__n">${p.n}</span><span class="card__st">${p.meta}</span><span class="card__state s-${p.st}"><i></i>${p.stLabel}</span></div>
+      <h3>${p.name}</h3>
+      <p>${p.short}</p>
+      <div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+    </div>
+    <div class="card__img">
+      ${p.device==='phone'
+        ? `<div class="mock-phone"><img loading="lazy" src="${p.cover}" alt="${p.name}"></div>`
+        : `<div class="mock-web"><div class="mock-web__bar"><i></i><i></i><i></i><span></span></div>
+             <img loading="lazy" src="${p.cover}" alt="${p.name}"></div>`}
+      <span class="card__open">Открыть кейс</span>
+    </div>
+  </article>`}).join('');
+
+}
+
+
+let L = (new URLSearchParams(location.search).get('lang')
+        || localStorage.getItem('lang')
+        || (navigator.language||'ru').slice(0,2));
+if(L!=='en') L='ru';
+
+function tr(p){ return L==='en' && EN[p.id] ? Object.assign({}, p, EN[p.id]) : p; }
+
+function applyStatic(){
+  const d = T[L];
+  document.querySelectorAll('[data-i]').forEach(el=>{
+    const v = d[el.dataset.i]; if(v!=null) el.innerHTML = v;
+  });
+  document.documentElement.lang = L;
+  document.querySelectorAll('.lang button').forEach(b=>
+    b.setAttribute('aria-pressed', String(b.dataset.lang===L)));
+  const sk=document.getElementById('skills');
+  if(sk) sk.innerHTML = d.sk.map(([k,v])=>
+    `<div class="skill"><div class="skill__k">${k}</div><div class="skill__v">${v}</div></div>`).join('');
+}
+
+document.getElementById('yr').textContent = '© ' + new Date().getFullYear();
+render();
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{
+  L=b.dataset.lang; try{localStorage.setItem('lang',L)}catch(e){}
+  const u=new URL(location); u.searchParams.set('lang',L); history.replaceState(null,'',u);
+  render();
+});
+
+/* ── modal ── */
+const ov=document.getElementById('ov'), md=document.getElementById('md'),
+      mdIn=document.getElementById('md-in'), mdEb=document.getElementById('md-eyebrow');
+let lastFocus=null;
+
+function open(id){
+  const o = P.find(x=>x.id===id); if(!o) return; const p = tr(o);
+  lastFocus = document.activeElement;
+  mdEb.innerHTML = `${p.n} / ${p.name}`;
+  mdIn.innerHTML = `
+    <h2>${p.name}</h2>
+    <div class="md__facts">${p.facts.map(([k,v])=>
+      `<div class="fact"><div class="fact__k">${k}</div><div class="fact__v">${v}</div></div>`).join('')}</div>
+    <div class="md__task">${p.task}</div>
+    ${p.body}`;
+  md.classList.add('on'); ov.classList.add('on');
+  document.body.classList.add('lock'); md.scrollTop=0;
+  document.getElementById('md-x').focus();
+}
+function close(){
+  md.classList.remove('on'); ov.classList.remove('on');
+  document.body.classList.remove('lock');
+  if(lastFocus) lastFocus.focus();
+}
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-id]');
+  if(t){ open(t.dataset.id); return; }
+  if(e.target===ov || e.target.id==='md-x') close();
+});
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape' && md.classList.contains('on')) close();
+  if((e.key==='Enter'||e.key===' ') && document.activeElement.dataset?.id){
+    e.preventDefault(); open(document.activeElement.dataset.id);
+  }
+});
+</script>
+</body>
+</html>
